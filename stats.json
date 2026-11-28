@@ -1,15 +1,11 @@
 {
-  "totalArticles": 35,
+  "totalArticles": 34,
   "todayArticles": 0,
   "highImportanceCount": 0,
-  "mediumImportanceCount": 23,
-  "lowImportanceCount": 12,
-  "averageImportance": "5.8",
+  "mediumImportanceCount": 19,
+  "lowImportanceCount": 15,
+  "averageImportance": "5.7",
   "sourceStats": [
-    {
-      "source": "Prtimes.jp",
-      "count": 9
-    },
     {
       "source": "OpenAI News",
       "count": 5
@@ -23,34 +19,38 @@
       "count": 5
     },
     {
-      "source": "Itmedia.co.jp",
+      "source": "Machicon.jp",
+      "count": 5
+    },
+    {
+      "source": "Livedoor.com",
       "count": 2
     },
     {
-      "source": "CNET",
+      "source": "Prtimes.jp",
       "count": 2
     },
     {
-      "source": "Speakerdeck.com",
+      "source": "Onecall2ch.com",
       "count": 1
     },
     {
-      "source": "Diamond.jp",
+      "source": "Macotakara.jp",
       "count": 1
     },
     {
-      "source": "Phileweb.com",
+      "source": "Shopdd.jp",
       "count": 1
     },
     {
-      "source": "ZDNet",
+      "source": "Zenn.dev",
       "count": 1
     }
   ],
   "categoryStats": [
     {
       "category": "AI News",
-      "count": 35
+      "count": 34
     }
   ],
   "totalTools": 6,
@@ -83,7 +83,7 @@
     },
     {
       "date": "2026/11/27",
-      "articleCount": 20,
+      "articleCount": 19,
       "highImportanceCount": 0
     },
     {
@@ -92,8 +92,8 @@
       "highImportanceCount": 0
     }
   ],
-  "lastUpdated": "2026-11-28T07:26:07.323Z",
-  "updateTime": "2026/11/28 7:26:07",
+  "lastUpdated": "2026-11-28T17:17:15.337Z",
+  "updateTime": "2026/11/28 17:17:15",
   "systemInfo": {
     "version": "1.0.0",
     "autoUpdate": true,
@@ -106,7 +106,7 @@
       "2024/3/28": 1,
       "2024/3/20": 2,
       "2024/3/18": 1,
-      "2026/11/27": 20,
+      "2026/11/27": 19,
       "2024/3/29": 1,
       "2026/11/18": 2,
       "2026/11/23": 1,
@@ -115,7 +115,7 @@
     "topKeywords": [
       {
         "keyword": "AI",
-        "count": 21
+        "count": 17
       },
       {
         "keyword": "Google",
@@ -123,27 +123,19 @@
       },
       {
         "keyword": "ChatGPT",
-        "count": 1
-      },
-      {
-        "keyword": "人工知能",
-        "count": 1
-      },
-      {
-        "keyword": "Microsoft",
-        "count": 1
+        "count": 2
       }
     ],
     "trendingTopics": [
       {
         "topic": "ロボット",
-        "mentions": 2
+        "mentions": 1
       }
     ],
     "qualityMetrics": {
       "articlesWithSummary": 0,
-      "averageTitleLength": 50.6,
-      "sourceDiversity": 13
+      "averageTitleLength": 58.14705882352941,
+      "sourceDiversity": 16
     }
   }
 }
