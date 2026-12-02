@@ -1,5 +1,25 @@
 [
   {
+    "title": "The demand for frontier intelligence",
+    "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "publishedAt": "Wed, 02 Dec 2026 20:00:00 GMT",
+    "source": "OpenAI News",
+    "category": "AI News",
+    "importance": 8,
+    "type": "rss"
+  },
+  {
+    "title": "Bringing dots to more people in ChatGPT",
+    "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "publishedAt": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "source": "OpenAI News",
+    "category": "AI News",
+    "importance": 8,
+    "type": "rss"
+  },
+  {
     "title": "OpenAI and AWS expand partnership at re:Invent",
     "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
     "url": "https://openai.com/index/openai-aws-reinvent-2026",
@@ -28,16 +48,6 @@
     "category": "AI News",
     "importance": 8,
     "type": "rss"
-  },
-  {
-    "title": "Apple対OpenAIの法廷闘争で「OpenAIに転職した元従業員が仕事用Macを丸ごとコピーした」と主張",
-    "description": "OpenAIで働くAppleの元従業員が、Appleの機密情報を盗んだとして両社は法廷闘争を繰り広げています。新たに、OpenAIのハードウェア担当最高責任者であるタン・タン氏は、Appleから退職する直前に社用PCや機密ファイルを私用PCにコピーしていたとAppleが主張したことが分かりました。Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving - 9to5Machttps://9to…",
-    "url": "https://news.livedoor.com/article/detail/32948511/",
-    "publishedAt": "2026-12-01T06:00:00Z",
-    "source": "Livedoor.com",
-    "category": "AI News",
-    "importance": 8,
-    "type": "newsapi"
   },
   {
     "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
@@ -70,26 +80,6 @@
     "type": "rss"
   },
   {
-    "title": "ひろゆき氏、ファイナルファンタジー最新作を62時間でクリア「伏線回収にやられました」",
-    "description": "2026/11/29\nインターネット匿名掲示板「2ちゃんねる」創設者で実業家のひろゆきこと西村博之氏(50)が29日までに、自身のXを更新し、人気ゲームをクリアしたことを報告。人工知能(AI)規制案にも私見を述べた。政府は2...https://hayabusa9.5ch.io/test/read.cgi/mnewsplus/1796105253/",
-    "url": "https://www.2nn.jp/mnewsplus/1796105253/",
-    "publishedAt": "2026-12-01T06:07:33Z",
-    "source": "Www.2nn.jp",
-    "category": "AI News",
-    "importance": 7,
-    "type": "newsapi"
-  },
-  {
-    "title": "累計生産台数10万台突破のBONX Gripに待望の後継機 | BONX Grip2が2026年12月に登場",
-    "description": "[BONX]\n[画像1: https://prcdn.freetls.fastly.net/release_image/20459/197/20459-197-1cbc6ef20f131a0b480d6b44e96ee8c4-3900x2194.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000197.000020459.html",
-    "publishedAt": "2026-12-01T06:02:29Z",
-    "source": "Prtimes.jp",
-    "category": "AI News",
-    "importance": 7,
-    "type": "newsapi"
-  },
-  {
     "title": "Generative AI to quantify uncertainty in weather forecasting",
     "description": "Posted by Lizao (Larry) Li, Software Engineer, and Rob Carver, Research Scientist, Google Research\n\n\n\n\nAccurate weather forecasts can have a direct impact on people’s lives, from helping make routine decisions, like what to pack for a day’s activities, to informing urgent actions, for example, protecting people in the face of hazardous weather conditions. The importance of accurate and timely weather forecasts will only increase as the climate changes. Recognizing this, we at Google have been investing in weather and climate research to help ensure that the forecasting technology of tomorrow can meet the demand for reliable weather information. Some of our recent innovations include MetNet-3, Google's high-resolution forecasts up to 24-hours into the future, and GraphCast, a weather model that can predict weather up to 10 days ahead.\n\n \n\n\nWeather is inherently stochastic. To quantify the uncertainty, traditional methods rely on physics-based simulation to generate an ensemble of forecasts. However, it is computationally costly to generate a large ensemble so that rare and extreme weather events can be discerned and characterized accurately.  \n\n\nWith that in mind, we are excited to announce our latest innovation designed to accelerate progress in weather forecasting, Scalable Ensemble Envelope Diffusion Sampler (SEEDS), recently published in Science Advances. SEEDS is a generative AI model that can efficiently generate ensembles of weather forecasts at scale at a small fraction of the cost of traditional physics-based forecasting models. This technology opens up novel opportunities for weather and climate science, and it represents one of the first applications to weather and climate forecasting of probabilistic diffusion models, a generative AI technology behind recent advances in media generation.\n\n \n\nThe need for probabilistic forecasts: the butterfly effect\nAmerican Association for the Advancement of Science meeting in Washington, D.C., MIT meteorology professor Ed Lorenz gave a talk entitled, “Does the Flap of a Butterfly's Wings in Brazil Set Off a Tornado in Texas?” which contributed to the term “butterfly effect”. He was building on his earlier, landmark 1963 paper where he examined the feasibility of “very-long-range weather prediction” and described how errors in initial conditions grow exponentially when integrated in time with numerical weather prediction models. This exponential error growth, known as chaos, results in a deterministic predictability limit that restricts the use of individual forecasts in decision making, because they do not quantify the inherent uncertainty of weather conditions. This is particularly problematic when forecasting extreme weather events, such as hurricanes, heatwaves, or floods.\n\n\nRecognizing the limitations of deterministic forecasts, weather agencies around the world issue probabilistic forecasts. Such forecasts are based on ensembles of deterministic forecasts, each of which is generated by including synthetic noise in the initial conditions and stochasticity in the physical processes. Leveraging the fast error growth rate in weather models, the forecasts in an ensemble are purposefully different: the initial uncertainties are tuned to generate runs that are as different as possible and the stochastic processes in the weather model introduce additional differences during the model run. The error growth is mitigated by averaging all the forecasts in the ensemble and the variability in the ensemble of forecasts quantifies the uncertainty of the weather conditions.\n\n\nWhile effective, generating these probabilistic forecasts is computationally costly. They require running highly complex numerical weather models on massive supercomputers multiple times. Consequently, many operational weather forecasts can only afford to generate ~10–50 ensemble members for each forecast cycle. This is a problem for users concerned with the likelihood of rare but high-impact weather events, which typically require much larger ensembles to assess beyond a few days. For instance, one would need a 10,000-member ensemble to forecast the likelihood of events with 1% probability of occurrence with a relative error less than 10%. Quantifying the probability of such extreme events could be useful, for example, for emergency management preparation or for energy traders.\n\n \n\nSEEDS: AI-enabled advances\npaper, we present the Scalable Ensemble Envelope Diffusion Sampler (SEEDS), a generative AI technology for weather forecast ensemble generation. SEEDS is based on denoising diffusion probabilistic models, a state-of-the-art generative AI method pioneered in part by Google Research.\n\n\nSEEDS can generate a large ensemble conditioned on as few as one or two forecasts from an operational numerical weather prediction system. The generated ensembles not only yield plausible real-weather–like forecasts but also match or exceed physics-based ensembles in skill metrics such as the rank histogram, the root-mean-squared error (RMSE), and the continuous ranked probability score (CRPS). In particular, the generated ensembles assign more accurate likelihoods to the tail of the forecast distribution, such as ±2σ and ±3σ weather events. Most importantly, the computational cost of the model is negligible when compared to the hours of computational time needed by supercomputers to make a forecast. It has a throughput of 256 ensemble members (at 2° resolution) per 3 minutes on Google Cloud TPUv3-32 instances and can easily scale to higher throughput by deploying more accelerators. \n\n\n\n\nSEEDS generates an order-of-magnitude more samples to in-fill distributions of weather patterns.\n\nGenerating plausible weather forecasts\nGlobal Ensemble Forecast System, GEFS) for a particular date during the 2022 European heat waves. We also compare the results to the forecasts from a Gaussian model that predicts the univariate mean and standard deviation of each atmospheric field at each location, a common and computationally efficient but less sophisticated data-driven approach. This Gaussian model is meant to characterize the output of pointwise post-processing, which ignores correlations and treats each grid point as an independent random variable. In contrast, a real weather map would have detailed correlational structures. \n\n\nBecause SEEDS directly models the joint distribution of the atmospheric state, it realistically captures both the spatial covariance and the correlation between mid-tropospheric geopotential and mean sea level pressure, both of which are closely related and are commonly used by weather forecasters for evaluation and verification of forecasts. Gradients in the mean sea level pressure are what drive winds at the surface, while gradients in mid-tropospheric geopotential create upper-level winds that move large-scale weather patterns. \n\n\nThe generated samples from SEEDS shown in the figure below (frames Ca–Ch) display a geopotential trough west of Portugal with spatial structure similar to that found in the operational U.S. forecasts or the reanalysis based on observations. Although the Gaussian model predicts the marginal univariate distributions adequately, it fails to capture cross-field or spatial correlations. This hinders the assessment of the effects that these anomalies may have on hot air intrusions from North Africa, which can exacerbate heat waves over Europe.\n\n\n\n\nStamp maps over Europe on 2022/07/14 at 0:00 UTC. The contours are for the mean sea level pressure (dashed lines mark isobars below 1010 hPa) while the heatmap depicts the geopotential height at the 500 hPa pressure level. (A) The ERA5 reanalysis, a proxy for real observations. (Ba-Bb) 2 members from the 7-day U.S. operational forecasts used as seeds to our model. (Ca-Ch) 8 samples drawn from SEEDS. (Da-Dh) 8 non-seeding members from the 7-day U.S. operational ensemble forecast. (Ea-Ed) 4 samples from a pointwise Gaussian model parameterized by the mean and variance of the entire U.S. operational ensemble.\n\nCovering extreme events more accurately  \n\n\nSEEDS provides better statistical coverage of the 2022/07/14 European extreme heat event, denoted by the brown star . Each plot shows the values of the total column-integrated water vapor (TCVW) vs. temperature over a grid point near Lisbon, Portugal from 16,384 samples generated by our models, shown as green dots, conditioned on 2 seeds (blue squares) taken from the 7-day U.S. operational ensemble forecasts (denoted by the sparser brown triangles). The valid forecast time is 1:00 local time. The solid contour levels correspond to iso-proportions of the kernel density of SEEDS, with the outermost one encircling 95% of the mass and 11.875% between each level.\n\n \n\nConclusion and future outlook\n \n\nAcknowledgements\nAll SEEDS authors, Lizao Li, Rob Carver, Ignacio Lopez-Gomez, Fei Sha and John Anderson, co-authored this blog post, with Carla Bromberg as Program Lead. We also thank Tom Small who designed the animation. Our colleagues at Google Research have provided invaluable advice to the SEEDS work. Among them, we thank Leonardo Zepeda-Núñez, Zhong Yi Wan, Stephan Rasp, Stephan Hoyer, and Tapio Schneider for their inputs and useful discussion. We thank Tyler Russell for additional technical program management, as well as Alex Merose for data coordination and support. We also thank Cenk Gazen, Shreya Agrawal, and Jason Hickey for discussions in the early stage of the SEEDS work.",
     "url": "https://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
@@ -110,134 +100,134 @@
     "type": "rss"
   },
   {
-    "title": "2026年の新語・流行語大賞、「りくりゅう」が年間大賞",
-    "description": "◇ 1: 名無し 2026/12/01(火) 14:06:27.62 ID:StbsoKs49\n \n\n\n\n【発表】年間大賞は「りくりゅう」2026年の新語・流行語大賞\nhttps://t.co/no9amfhlZV\n▼TOP10に選ばれた用語\n・あかり、信じてるからな\n・AI暴走\n・言語化\n・酷暑日\n・消費税1%\n・好きすぎて滅!\n・ちいかわ(現...",
-    "url": "https://gahalog.2chblog.jp/archives/52605208.html",
-    "publishedAt": "2026-12-01T06:15:16Z",
-    "source": "2chblog.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "Appleがニュースサイトや報道機関と提携し情報源へのリンク付きでSiri AIの応答に各社の報道を統合へ",
-    "description": "AppleはSiri AIの応答にニュースコンテンツを提供するため、幅広いニュース出版社と商業パートナーシップを締結することを発表しました。Apple partnerships expand access to news content in Siri AI responses - Applehttps://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/App…",
-    "url": "https://news.livedoor.com/article/detail/32948713/",
-    "publishedAt": "2026-12-01T06:15:00Z",
-    "source": "Livedoor.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
-    "description": "Amazon Web Servicesは、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、AIエージェントと数学的な論理の検証を用いて、非常に稀にしか発生しないようなバグであっても発見し修正する...",
-    "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
-    "publishedAt": "2026-12-01T06:09:38Z",
-    "source": "Publickey1.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "IP Infusion、最新版「OcNOS(R) 7.1」でEVPN-VXLANファブリックからMPLS-EVPNへのスティッチングに対応、800G AIファブリックでロスレス輻輳制御を実現",
-    "description": "[ACCESS]\nIP Infusion(https://www.ipinfusion.com/)（本社：米国カリフォルニア州、最高経営責任者：Tom Savoie）は、本日、サービスプロバイダーおよびデータセンター事業者におけるオープンハードウェアを基盤とするネ...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000533.000011476.html",
-    "publishedAt": "2026-12-01T06:00:45Z",
-    "source": "Prtimes.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "“八百万（やおよろず）のAI”が宿る街へ。万博パビリオン「null²」の豊田啓介氏ら16名が大阪・なんばで議論",
-    "description": "[株式会社Meta Osaka]\n　株式会社Meta Osaka（大阪市、代表取締役：毛利英昭）は、2026年11月20日（金）、なんばスカイオで一般社団法人Metaverse Japanと共催するビジネスフォーラム「JAPAN SPATIAL FORUM IN OSAKA 2026」を開催しま...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000107.000131350.html",
-    "publishedAt": "2026-12-01T06:00:00Z",
-    "source": "Prtimes.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "ヘルスケアスタートアップ「おいしい健康」『肥満・肥満症に関する調査白書 2026』を公開",
-    "description": "[おいしい健康]\nAI献立・栄養管理アプリ『おいしい健康』を運営する株式会社おいしい健康（代表取締役CEO：野尻哲也）は、おいしい健康会員388名を対象に、肥満・肥満症に関する意識、医療との接点、GLP-1／GIP受容体作動薬の使...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000187.000043855.html",
-    "publishedAt": "2026-12-01T06:00:00Z",
-    "source": "Prtimes.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "【12月16日(水)開催】AI時代のWeb広告ウェビナー：その広告代理店、御社の広告運用にどれだけ時間をかけられていますか?",
-    "description": "[株式会社sizebook]\n株式会社sizebook（本社：東京都港区、代表取締役：松森 良輔）は、2026年12月16日(水)の14:00～15:00および17:00～18:00に、AI時代のWeb広告ウェビナー『その広告代理店、御社の広告運用にどれだけ時間をかけら...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000030.000084542.html",
-    "publishedAt": "2026-12-01T06:00:00Z",
-    "source": "Prtimes.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "【開催報告】生成AIが通話の文脈から危険を察知する「みやブルフォン」ラウンドテーブルを開催",
-    "description": "[BBSS株式会社]\nAIとITサービスを通じて人と社会を“みまもる”BBSS株式会社（本社：東京都港区、代表取締役社長：本多 晋弥、以下BBSS）は、2026年11月25日（水）、AIで特殊詐欺の可能性を判定する電話アプリ「みやブルフォン」の...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000229.000008525.html",
-    "publishedAt": "2026-12-01T06:00:00Z",
-    "source": "Prtimes.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "【AI・半導体の次なる投資テーマとは】2027年を見据えた世界市場の変化と投資機会を探るセミナーを開催",
-    "description": "[アイザワ証券グループ株式会社]\nアイザワ証券株式会社（本社所在地：東京都港区、代表取締役社長：藍澤 卓弥、以下「当社」）は、2026年12月13日（日）、2027年に向けた世界金融市場の展望をテーマとするWebセミナー（以下「本セミナー」）を開...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000087.000133438.html",
-    "publishedAt": "2026-12-01T06:00:00Z",
-    "source": "Prtimes.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "株式会社Web3ConsultingDIFINES、初心者からDFSChainを学べる会員制オンラインサロン「DFS Collective」を推奨。DFS Academyを活用した学習環境の普及へ",
-    "description": "DIFINESは2026年11月30日、株式会社RE.senseが運営する会員制・非公開オンラインサロン「DFS Collective（ディーエフエス・コレクティブ）」を、DFSChainを学ぶためのオンラインコミュニティとして推奨することを発表しました。DFS Collectiveは、DIFINESが直接運営する公式オンラインサロンではありませんが、初心者に...",
-    "url": "https://japan.cnet.com/release/31228639/",
-    "publishedAt": "2026-12-01T06:00:00Z",
-    "source": "CNET",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "「シリＡＩ」で報道機関と提携　回答で正確な情報提供―米アップル",
-    "description": "【シリコンバレー時事】米アップルは１１月３０日、人工知能（ＡＩ）で強化された音声アシスタント機能「Ｓｉｒｉ（シリ）ＡＩ」を巡り、米紙ワシントン・ポストや英公共放送ＢＢＣなどの報道機関と提携したと発表した。利用者の質問にＡＩが各報道機関の記事に基づいて回答を行い、正確な情報を提供できるようにする。",
-    "url": "https://www.jiji.com/jc/article?k=2026120100653&g=int",
-    "publishedAt": "2026-12-01T05:57:00Z",
+    "title": "カナダ政府にサイバー攻撃　一部データ流出、ＡＩ悪用懸念",
+    "description": "【ニューヨーク時事】カナダのカーニー首相は１日、政府を標的としたサイバー攻撃で「一部のデータが流出した」と記者団に語った。現地メディアが報じた。人工知能（ＡＩ）を悪用した攻撃による国家安全保障への脅威が高まっていると警告した。",
+    "url": "https://www.jiji.com/jc/article?k=2026120200150&g=int",
+    "publishedAt": "2026-12-01T21:07:00Z",
     "source": "Jiji.com",
     "category": "AI News",
     "importance": 6,
     "type": "newsapi"
   },
   {
-    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-    "publishedAt": "Mon, 30 Nov 2026 00:00:00 GMT",
-    "source": "OpenAI News",
+    "title": "ファナック創業家､安川電機も大注目する鴻海｢フィジカルAI｣のすごみ･･･踊るロボではなく工場で働く現実目線の戦い方 | ビジネス | 東洋経済オンライン",
+    "description": "AIサーバーとEV（電気自動車）が主役のはずの会場に、名だたる日本企業の顔ぶれがひときわ目立つ一角があった。10月末、台北市で開かれた鴻海（ホンハイ）精密工業の技術展示会「フォックスコン・テクノロジ…",
+    "url": "https://toyokeizai.net/articles/-/966378?display=b",
+    "publishedAt": "2026-12-01T21:00:00Z",
+    "source": "Toyokeizai.net",
     "category": "AI News",
-    "importance": 5,
-    "type": "rss"
+    "importance": 6,
+    "type": "newsapi"
   },
   {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "publishedAt": "Tue, 24 Nov 2026 13:00:00 GMT",
-    "source": "OpenAI News",
+    "title": "株価が急落しても買われない金、AIバブルの本格調整で円高と金高が同時に進む恐れも【土田陽介のユーラシアモニター】安全資産よりドル現金が選ばれる異例、信用収縮と金融緩和が金価格反転の鍵に - 経済観測",
+    "description": "10月6日にピークを打ったNASDAQ100指数は、その後の1カ月半で約20%下落し、弱気相場入りした（図表1）。　一方、このような弱気相場の局面で買われるはずの金も価格が下落している点が気がかりである。金価格そのものは今年2月にピークアウトし、一時4600ドル台を回復していたが、結局は3500ドルを割り込む展開となった。　過去にNASDAQ100指数が急落した局面、例えば2024年4月や2025",
+    "url": "https://jbpress.ismedia.jp/articles/-/98342",
+    "publishedAt": "2026-12-01T21:00:00Z",
+    "source": "Ismedia.jp",
     "category": "AI News",
-    "importance": 5,
-    "type": "rss"
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "世界が乗り換えを急ぐ耐量子暗号に早くも理論上の弱点か、AIが変えつつある暗号技術の寿命【生成AI事件簿】米アンソロピックのAI「Claude」が導いた数学的発見、専門家が検証を重ねてきた耐量子暗号に何が？ - 地球の明日",
+    "description": "2026年11月30日、英Guardianは、米AI企業Anthropicが、ある暗号の安全性を揺るがす計算手法を発見し、近く公表する見通しだと報じた。対象は古い暗号ではない。将来の量子コンピュータにも耐えられるよう設計され、世界が乗り換えを進めている新しい暗号である。同じ日、Reutersも複数の関係者の話として、同社が新しい暗号の安全性に関わる発表を準備していると伝えた。　ネット銀行の振り込み",
+    "url": "https://jbpress.ismedia.jp/articles/-/98337",
+    "publishedAt": "2026-12-01T21:00:00Z",
+    "source": "Ismedia.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "医療AI市場で競争優位を築く方法 5つの戦略的選択",
+    "description": "サマリー：医療AI市場の急速な進化に伴い、最先端の技術を保有するだけでは持続的な競争優位を築けなくなっている。基盤モデルの普及によって機能を低コストで模倣できるようになった中で、勝者となるには何が必要なのか。単なる業務効率化に留まらず、差別化された価値提案や業務フローの統合、強固なモート（防御壁）の構築など、医療ビジネスにおいて真の競争優位を生み出す5つの戦略的選択を提示する。",
+    "url": "https://dhbr.diamond.jp/articles/-/14944",
+    "publishedAt": "2026-12-01T21:00:00Z",
+    "source": "Diamond.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "〈世界の成長センター〉ASEANの2027年4.8%成長を制約する｢4つの摩擦｣とは？ 変化に追いつかぬインフラと制度 | 政治・経済・投資 | 東洋経済オンライン",
+    "description": "2027年も成長が期待されるASEAN。しかし､その道のりは地政学リスクやAI投資､若者の雇用､気候変動､そして金融デジタル化という\"摩擦\"に満ちています。これら成長のカギを握る課題にどう挑むべきか､企業や政策の視点から探ります。",
+    "url": "https://toyokeizai.net/articles/-/966392?display=b",
+    "publishedAt": "2026-12-01T21:00:00Z",
+    "source": "Toyokeizai.net",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "トレカ専門AIライブオークションアプリ「Kuraza」が12月1日配信開始！　毎晩1ドルスタートで世界のコレクターへ",
+    "description": "VELVETT Pte. Ltd.は12月1日、トレカ専門AIライブオークションアプリ『Kuraza』（クラザ）をApp StoreとGoogle Playで同日より全世界に向けて配信開始したと発表しました。日本のトレーディングカードゲーム",
+    "url": "https://www.appbank.net/2026/12/02/iphone-news/3185871.php",
+    "publishedAt": "2026-12-01T21:00:00Z",
+    "source": "Appbank.net",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "「なんとなく集計する」から「根拠をもって提案する」へ。ユースフル、生成AI×データ分析が学べる新講座を12月1日から提供開始",
+    "description": "[ユースフル株式会社]\n[画像1: https://prcdn.freetls.fastly.net/release_image/152797/73/152797-73-5765dcec186a186af2408e496a6dc721-1280x720.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&a...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000073.000152797.html",
+    "publishedAt": "2026-12-01T21:00:00Z",
+    "source": "Prtimes.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+    "description": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAI...",
+    "url": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+    "publishedAt": "2026-12-01T20:43:56Z",
+    "source": "Publickey1.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "【アップデート】 AWS Billing and Cost Management に AI cost ダッシュボードが追加されました",
+    "description": "AIコストも管理できるようになった",
+    "url": "https://dev.classmethod.jp/articles/aws-ai-cost-governance-2026-reinvent/",
+    "publishedAt": "2026-12-01T18:20:43Z",
+    "source": "Classmethod.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "[アップデート]AWS Assurance が一般提供開始。AI で監査証跡の収集とドリフト検知を自動化 #AWSreInvent",
+    "description": "re:Invent 2026 で、AI によるコンプライアンスサービス「AWS Assurance」が一般提供開始されました。600 種類以上の AWS リソースから証跡を自動収集し、SOC 2 や PCI DSS など 15 以上のフレームワークへの準拠状況を継続的に評価します。公式情報で内容を整理し、料金の考え方と、どんなお客様・フェーズに向くかを TAM の視点で考えました。",
+    "url": "https://dev.classmethod.jp/articles/reinvent2026-aws-assurance-ga/",
+    "publishedAt": "2026-12-01T18:12:26Z",
+    "source": "Classmethod.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "[アップデート]AIに質問しながらセキュリティ対応ができるAWS Continuum web appが限定プレビューで発表されました #AWSreInvent",
+    "description": "AWS Continuumの各機能とAWS Security Hubの検出結果を1つの画面で扱えるAWS Continuum web appが限定プレビューで発表されました。セキュリティ運用が変わりそうな気配…",
+    "url": "https://dev.classmethod.jp/articles/aws-continuum-web-app-gated-preview/",
+    "publishedAt": "2026-12-01T17:44:17Z",
+    "source": "Classmethod.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "フィジカルAI・模倣学習向け双腕ロボットキットを開発",
+    "description": "[アスラテック株式会社]\nアスラテック株式会社（本社：東京都港区、代表取締役社長：酒谷 正人、チーフロボットクリエイター：吉崎 航、以下「アスラテック」）と、東京都公立大学法人発ベンチャーである株式会社東海林ファジィロボット...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000025.000018583.html",
+    "publishedAt": "2026-12-01T17:40:34Z",
+    "source": "Prtimes.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
   },
   {
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -290,61 +280,71 @@
     "type": "rss"
   },
   {
-    "title": "“りくりゅう”三浦璃来➡木原龍一へ「おめでと～（笑）」流行語大賞受賞　　“受賞ラッシュ”の1年、次は「アイス“ショー”で頑張ります」【授賞語一覧】",
-    "description": "2026年の新語・流行語大賞が発表され表彰式が1日、都内で行われ、年間大賞にミラノ・コルティナ五輪金メダリストの『りくりゅう』が選ばれた。“りくりゅう”こと三浦璃来さん（24）・木原龍一さん（34）が授賞式に出席し、大賞受賞の喜びを語った。木原さんは「1年前はなかなかこういった賞をいただけるっていうことは全く想像してなかった。今回このような賞をいただくことができて本当に嬉しく思っています。全文TBS NEWS DIG 12月01日15時25分",
-    "url": "https://news.livedoor.com/article/detail/32948851/",
-    "publishedAt": "2026-12-01T06:25:00Z",
-    "source": "Livedoor.com",
+    "title": "Claude Managed Agents for Amazon Bedrock がプレビューで登場しました #AWSreInvent",
+    "description": "Anthropic のエージェントハーネスを Amazon Bedrock が運用する Claude Managed Agents for Amazon Bedrock がプレビューで登場しました。東京リージョンのコンソールでエージェントとセッションを作り、SDK の呼び出しコードを確認しました。",
+    "url": "https://dev.classmethod.jp/articles/claude-managed-agents-amazon-bedrock-preview/",
+    "publishedAt": "2026-12-01T21:07:13Z",
+    "source": "Classmethod.jp",
     "category": "AI News",
     "importance": 5,
     "type": "newsapi"
   },
   {
-    "title": "おひとりさま高齢者を支えるあかり保証、奈良に支店を開設",
-    "description": "[株式会社あかり保証]\n弁護士・司法書士・ケアマネジャー等の信頼できる専門家集団とともに、国のガイドラインを遵守して、高齢者等に対して高齢者等終身サポート事業（身元保証事業等）を提供する株式会社あかり保証（代表取締役：清...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000100.000156029.html",
-    "publishedAt": "2026-12-01T06:24:47Z",
+    "title": "今から日本一Obsidianに詳しいサイトを作る",
+    "description": "楽しくない読書から音楽の練習やジョギングに広がった考え方、ごりゅご.comの更新再開、LLRのタイムライン、12月12日の大阪ライブを紹介します。",
+    "url": "https://knowledgestuck.substack.com/p/2026-oct-nov-review",
+    "publishedAt": "2026-12-01T21:01:01Z",
+    "source": "Substack.com",
+    "category": "AI News",
+    "importance": 5,
+    "type": "newsapi"
+  },
+  {
+    "title": "【最大58%OFF】SwitchBot公式サイトで「ブラックフライデーセール」が開催中〜12月7日まで",
+    "description": "SwitchBotが、公式サイトでセール「ブラックフライデー」を11月27日0時から12月7日23時59分まで開催します。 割引率は最大58% 最大の58%OFFは「お掃除ロボットS10」で、通常価格119,820円が4 […]©2019 \"Touch Lab - タッチ ラボ\".",
+    "url": "https://touchlab.jp/2026/12/switchbot_blackfriday_2026/",
+    "publishedAt": "2026-12-01T20:00:31Z",
+    "source": "Touchlab.jp",
+    "category": "AI News",
+    "importance": 5,
+    "type": "newsapi"
+  },
+  {
+    "title": "[速報] Amazon Bedrock Gateway とスマートルーティング機能が限定プレビューで登場しました",
+    "description": "AWS re:Invent 2026で Amazon Bedrock Gateway と smart routing が発表されました。Entra ID や Okta など既存の IdP を利用しながら、ユーザー/グループレベルの支出制限、モデル制限ができるみたいです。限定プレビューで登場です。",
+    "url": "https://dev.classmethod.jp/articles/amazon-bedrock-gateway-smart-routing-gated-preview/",
+    "publishedAt": "2026-12-01T17:38:06Z",
+    "source": "Classmethod.jp",
+    "category": "AI News",
+    "importance": 5,
+    "type": "newsapi"
+  },
+  {
+    "title": "[新サービス] AWS Context が一般提供（GA）開始、 エージェントに業務知識を MCP ツールで提供 #AWSreInvent",
+    "description": "AWS Context が一般提供（GA）になりました。AWS Glue Data Catalog や SharePoint などに接続してコンテキストグラフを作り、エージェントは MCP ツールで検索や SQL クエリができます。回答には根拠のソースが付き、参照範囲は呼び出し元の権限に絞られます。料金と対応リージョンも解説します。",
+    "url": "https://dev.classmethod.jp/articles/20261201-aws-context-is-now-generally-available/",
+    "publishedAt": "2026-12-01T17:30:41Z",
+    "source": "Classmethod.jp",
+    "category": "AI News",
+    "importance": 5,
+    "type": "newsapi"
+  },
+  {
+    "title": "三菱総合研究所、「令和8年度　広域自治体による資源循環システムの構築に向けた実証事業」を開始",
+    "description": "[株式会社三菱総合研究所]\n株式会社三菱総合研究所（代表取締役 社長執行役員：籔田健二、以下 MRI）は、経済産業省「令和８年度資源自律経済確立産官学連携加速化事業費（広域自治体による資源循環システムの構築に向けた実証事業）」の委...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000293.000050210.html",
+    "publishedAt": "2026-12-01T17:10:02Z",
     "source": "Prtimes.jp",
     "category": "AI News",
     "importance": 5,
     "type": "newsapi"
   },
   {
-    "title": "ハンター・シェイファーが魅せる近未来ファッション。『ブレードランナー 2099』プロモーションの全ルック",
-    "description": "近未来的なデザインや彫刻的なシルエット、大胆な色使いに、劇中の衣装へのオマージュも。ドラマ『ブレードランナー 2099』のプロモーションで、ハンター・シェイファーが披露した個性豊かな6つのルックを振り返る。",
-    "url": "https://www.vogue.co.jp/article/hunter-schafer-blade-runner-2099-looks",
-    "publishedAt": "2026-12-01T06:12:00Z",
-    "source": "Vogue.co.jp",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "楽天グループ株式会社楽天モバイル、「2026年 オリコン顧客満足度(R)調査『携帯キャリア』ランキング」で4年連続総合1位を受賞",
-    "description": "- 「年齢層別」ランキングおよび「利用者構成別」ランキングのすべてで1位を獲得 -　楽天モバイル株式会社（以下 「楽天モバイル」）は、オリコン株式会社（本社：東京都港区 代表取締役社長：佐藤 直也）が発表した「2026年 オリコン顧客満足度(R)調査 『携帯キャリア』ランキング」（以下「本調査」）において、9項目...",
-    "url": "https://japan.cnet.com/release/31228781/",
-    "publishedAt": "2026-12-01T06:10:27Z",
-    "source": "CNET",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "LP Information Co.,Ltd宇宙資源探査サービス市場調査：規模・状況・調べ方・算出方法--年平均成長率（CAGR）約26.13％",
-    "description": "LP Informationは宇宙資源探査サービスの世界市場調査を発表した。本調査では、探査技術、市場成長、競争環境、地域構造およびバリューチェーンの変化を分析し、月極域の水氷、重要鉱物調査、商業深宇宙ミッションが生み出す需要に注目する。宇宙資源探査サービスとは、月、火星、小惑星およびその他の天体を対象として...",
-    "url": "https://japan.cnet.com/release/31228640/",
-    "publishedAt": "2026-12-01T06:00:00Z",
-    "source": "CNET",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "Survey Reports合同会社日本の半導体EUV下層膜材料市場：2nm半導体製造、High-NA EUVの拡大、先端材料への投資が大きな事業機会を創出",
-    "description": "日本の半導体EUV下層膜材料市場は、先端半導体製造において極端紫外線（EUV）フォトレジストの下に塗布される特殊化学材料で構成されています。これらの材料は、レジストの密着性を向上させ、光学特性や界面特性を制御し、パターン転写を強化するとともに、後続のエッチング工程に適した表面を形成することで、リソグラ...",
-    "url": "https://japan.cnet.com/release/31228642/",
-    "publishedAt": "2026-12-01T06:00:00Z",
-    "source": "CNET",
+    "title": "名古屋・なごのキャンパスに次世代モビリティ12社が集結。電動車いすや四輪パーソナルモビリティに無料で試乗できる「Move GALA」を12月15日・16日に開催",
+    "description": "[Plug and Play Japan株式会社]\n[画像1: https://prcdn.freetls.fastly.net/release_image/28153/300/28153-300-ecc8df3208c1488c2f51c80eb96ec998-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000300.000028153.html",
+    "publishedAt": "2026-12-01T17:10:02Z",
+    "source": "Prtimes.jp",
     "category": "AI News",
     "importance": 5,
     "type": "newsapi"
