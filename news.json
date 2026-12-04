@@ -1,13 +1,33 @@
 [
   {
-    "title": "ＫＤマーケットインサイツ株式会社日本のAIデータセンター向け光インターコネクト市場：NTTのIOWN構想、光チップレットの革新、1.6T接続が新たな投資機会を創出",
-    "description": "日本のAIデータセンター向け光インターコネクト市場は、人工知能（AI）、生成AI、クラウドコンピューティング、高性能コンピューティング（HPC）の普及に伴い、プロセッサ、サーバー、メモリシステム、データセンター施設間で転送されるデータ量が増加するなか、戦略的重要性を高めています。AIコンピューティングクラス...",
-    "url": "https://japan.cnet.com/release/31229289/",
-    "publishedAt": "2026-12-03T00:30:00Z",
-    "source": "CNET",
+    "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+    "description": "Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表...",
+    "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+    "publishedAt": "2026-12-03T15:29:28Z",
+    "source": "Publickey1.jp",
     "category": "AI News",
-    "importance": 9,
+    "importance": 10,
     "type": "newsapi"
+  },
+  {
+    "title": "ChatGPTの常駐型AI「dots」、Plus会員へ世界展開",
+    "description": "OpenAIは、常駐型AIアシスタント「dots」を、世界のChatGPT Plus会員に提供すると発表しました。接続したメールやカレンダーをもとに予定の重複などを知らせるほか、条件に合う物件探しといった継続的な作業も任…",
+    "url": "https://www.danshihack.com/2026/12/04/junp/open-ai-dots.html",
+    "publishedAt": "2026-12-03T15:00:57Z",
+    "source": "Danshihack.com",
+    "category": "AI News",
+    "importance": 10,
+    "type": "newsapi"
+  },
+  {
+    "title": "Expanding AI access for California’s public servants",
+    "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "publishedAt": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "source": "OpenAI News",
+    "category": "AI News",
+    "importance": 8,
+    "type": "rss"
   },
   {
     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -28,6 +48,16 @@
     "category": "AI News",
     "importance": 8,
     "type": "rss"
+  },
+  {
+    "title": "【不穏】OpenAI・Google・Microsoftなど大手8社が異例の共同声明、暗号技術に重大な脅威か「詳細はまだ明かせない」",
+    "description": "1: お断り ★ 2026/12/03(木) 16:52:17.36 ID:0v10E6d79\n Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、Op...",
+    "url": "https://nwknews.jp/archives/6277442.html",
+    "publishedAt": "2026-12-03T15:00:08Z",
+    "source": "Nwknews.jp",
+    "category": "AI News",
+    "importance": 8,
+    "type": "newsapi"
   },
   {
     "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
@@ -60,11 +90,11 @@
     "type": "rss"
   },
   {
-    "title": "Ｒｅｐｏｒｔ　Ｏｃｅａｎ株式会社レポートオーシャン株式会社プレスリリース : 長寿市場は2035年に664億米ドルへ拡大、CAGR7.52％で進む日本の長寿社会とヘルスケア産業の成長機会",
-    "description": "Report Oceanが提供する市場調査によると、長寿市場は2025年の321.5億米ドルから2035年には664億米ドルに達すると予測されており、2026年から2035年までの予測期間における年平均成長率（CAGR）は7.52％となる見通しです。健康寿命の延伸に対する社会的関心の高まりに加え、バイオテクノロジー、人工知能（AI）、再生医...",
-    "url": "https://japan.cnet.com/release/31229286/",
-    "publishedAt": "2026-12-03T00:30:00Z",
-    "source": "CNET",
+    "title": "【悲報】AI小説を容認していた『星新一賞』が終了。伊集院光「AIが殺したようなものだ」",
+    "description": "1:　 名無しさん  2026/12/03(木) 22:33:43.648 ID:Grk.PfYEP2013年に創設され、当初から人工知能（AI）を使った作品の応募を...",
+    "url": "http://yaraon-blog.com/archives/309566",
+    "publishedAt": "2026-12-03T14:44:57Z",
+    "source": "Yaraon-blog.com",
     "category": "AI News",
     "importance": 7,
     "type": "newsapi"
@@ -110,241 +140,161 @@
     "type": "rss"
   },
   {
-    "title": "紙・文具・事務用品の卸向け｜色・入数を省いた品番や廃番品の品番で届くFAX注文を、AIで自社商品コードに変換する品番変換マスタの作り方をまとめたレポート【2026年12月版】",
-    "description": "[株式会社OptiMax]\n株式会社OptiMax（本社：東京都文京区、代表取締役CEO：大須賀彰太、以下「当社」）は、紙・文具・事務用品の卸向けに「色・入数を省いた品番や廃番品の品番で届くFAX注文を、AIで自社商品コードに変換する品番変...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000033.000174045.html",
-    "publishedAt": "2026-12-03T00:40:35Z",
+    "title": "Imagen AIが大幅アップデート！写真選びからRAW現像まで試してみた【Lightroom Classic連携も検証】",
+    "description": "大幅アップデートしたImagen AIを、人物・犬・飛行機など101枚の写真で実機レビュー。AIセレクトの使いどころ、日本語チャットでの写真検索とRAW現像、Lightroom Classicに戻せる ... Copyright © 2026 studio9 All Rights Reserved.",
+    "url": "https://photo-studio9.com/imagenai_2026/",
+    "publishedAt": "2026-12-03T17:30:21Z",
+    "source": "Photo-studio9.com",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "【画像】中華料理屋、ネッコをトイレで飼育して大炎上wwwwww",
+    "description": "1：それでも動く名無し： 2026/11/14(土) 08:25:04.21 ID:vIgcmW7Z0.net  かわいそう               2：それでも動く名無し： 2026/11/14(土) 08:26:44.59 ID:GFf/FrOW0.net  かわE       3：それでも動く名無し： 2026/11/14(土) 08:27:17.64 ID:FL+ISdR9M.net  AI",
+    "url": "https://itaishinja.com/archives/5733498.html",
+    "publishedAt": "2026-12-03T16:02:25Z",
+    "source": "Itaishinja.com",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "【朗報】日本製「サカナAI」、ついに一般公開ｗｗｗｗ",
+    "description": "1：名無し\n：2026/12/02(水) 17:22:22.912 ID:XxLBEVy8M\n\n Sakana AIアプリ、公開 \n\n当社初のモバイルアプリ（iOS・Android）の配信を開始しました。日本・米国を含む複数の国や地域で、無料でご利用いただけます。\n\nダウンロード：https://t.co/sKOvzTn8Ve\n詳細ブロ...",
+    "url": "http://blog.livedoor.jp/kinisoku/archives/5733159.html",
+    "publishedAt": "2026-12-03T16:00:50Z",
+    "source": "Livedoor.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "20代後半女性に人気♥スイーツ付き自然体で出会う♡20代後半メイン｜同世代マッチング個室スタイル/White Key AI Matching/マッチングあり",
+    "description": "2027年1月4日(月) 19:30〜21:00（受付開始 19:15）に、新宿｜コンファレンス東京で開催する婚活パーティーです。対象は男性 26〜35歳 / 女性 25〜33歳・独身です。参加費は男性 5,500円 / 女性 500円です。本人確認は、当日受付で、公的証明書（運転免許証やマイナンバーカードなど）により満年齢を確認します。主催者情報はホワイトキーです。予約受付はmachicon JAPAN（運営：株式会社リンクバル）です。",
+    "url": "https://machicon.jp/events/AQzwV9/",
+    "publishedAt": "2026-12-03T16:00:10Z",
+    "source": "Machicon.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "おひとり参加♥恋愛前向きな出会い「170cm以上の高身長＆安定職業男性」♥Sweets付き♥個室スタイル/White Key AI Matching/マッチングあり",
+    "description": "2027年1月4日(月) 19:30〜21:00（受付開始 19:15）に、梅田｜大阪Hikari Loungeで開催する婚活パーティーです。対象は男性 26〜39歳 / 女性 25〜38歳・独身です。参加費は男性 4,000円 / 女性 500円です。本人確認は、当日受付で、公的証明書（運転免許証やマイナンバーカードなど）により満年齢を確認します。主催者情報はホワイトキーです。予約受付はmachicon JAPAN（運営：株式会社リンクバル）です。",
+    "url": "https://machicon.jp/events/gS3k0K/",
+    "publishedAt": "2026-12-03T16:00:07Z",
+    "source": "Machicon.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "90分で恋が動き出す♥リスタート婚活落ち着いた大人の出会い／安定したお仕事の男性中心個室スタイル/White Key AI Matching/マッチングあり",
+    "description": "2027年1月4日(月) 19:30〜21:00（受付開始 19:15）に、銀座｜WhiteKey GINZAで開催する婚活パーティーです。対象は男性 32〜45歳 / 女性 30〜44歳・独身です。参加費は男性 5,500円 / 女性 500円です。本人確認は、当日受付で、公的証明書（運転免許証やマイナンバーカードなど）により満年齢を確認します。主催者情報はホワイトキーです。予約受付はmachicon JAPAN（運営：株式会社リンクバル）です。",
+    "url": "https://machicon.jp/events/gpl4tJ/",
+    "publishedAt": "2026-12-03T16:00:04Z",
+    "source": "Machicon.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "4枚刺しで120Bモデルも動くIntel Arc Pro B70搭載ビデオカードがASUSから",
+    "description": "Intel Arc Pro B70搭載のAI向けビデオカード「UGEN-ARC-PRO-B70-32G」がASUSから発売された。",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2161665.html",
+    "publishedAt": "2026-12-03T15:00:00Z",
+    "source": "Impress.co.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "ドローンを人手不足の解消に、インフラ点検から宅配まで　KDDIスマートドローンが描く「空のフィジカルAI」",
+    "description": "「ドローンは『空のフィジカルAI』。この知見をロボットや自動運転にも広げていく」と語るのは、KDDIスマートドローンの博野雅文社長だ。3日、都内で開催されたイベント「KDDI SmartDrone CONNECT 2026」で、KDDIスマートドローンは、ドローンを「チャーター」する新たなサービスなどを発表した。",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2161468.html",
+    "publishedAt": "2026-12-03T15:00:00Z",
+    "source": "Impress.co.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "Channel Corporation、約35億円の資金調達を実施。累計調達額は約96億円に",
+    "description": "[株式会社 Channel Corporation]\n世界22カ国・25万チャネル以上が利用する（2026年10月時点）、顧客理解のためのAIエージェント「チャネルトーク」を展開する株式会社Channel Corporation（本社：東京都千代田区、代表取締役CEO：崔 在鎔）は、At...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000197.000029184.html",
+    "publishedAt": "2026-12-03T14:40:02Z",
     "source": "Prtimes.jp",
     "category": "AI News",
     "importance": 6,
     "type": "newsapi"
   },
   {
-    "title": "機械工具・産業機器の卸向け｜FAX注文書の型番をAI-OCRで読み取り、基幹システムに取り込む方法をまとめたレポート【2026年12月版】",
-    "description": "[株式会社OptiMax]\n株式会社OptiMax（本社：東京都文京区、代表取締役CEO：大須賀彰太、以下「当社」）は、機械工具・産業機器の卸向けに「FAX注文書の型番をAI-OCRで読み取り、基幹システムに取り込む方法をまとめたレポート」の20...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000031.000174045.html",
-    "publishedAt": "2026-12-03T00:40:35Z",
+    "title": "フィジカルAIの社会実装へ、人とロボットが共に働く未来を考える--ZenX代表・後藤正宏が「Physical AI Nexus Japan 特別編」に登壇",
+    "description": "[株式会社ZenX]\n株式会社ZenX（本社：東京都渋谷区、代表取締役CEO：後藤正宏）は、代表取締役CEOの後藤正宏が、2026年12月21日（月）に富士通 Uvance Innovation Studio（神奈川県川崎市）で開催される「Physical AI Nexus Japa...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000034.000150780.html",
+    "publishedAt": "2026-12-03T14:40:02Z",
     "source": "Prtimes.jp",
     "category": "AI News",
     "importance": 6,
     "type": "newsapi"
   },
   {
-    "title": "広告映像制作のOZU、制作物の「出してよいか」を判定する「OZU Co Production Manager」のMCP／CLI版ベータプログラムを開始―人間向けではなく、AI向けのサービス提供開始",
-    "description": "[株式会社OZU]\n[画像1: https://prcdn.freetls.fastly.net/release_image/160491/11/160491-11-b67a42592d6bf82aa98721781727beed-2880x1800.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000011.000160491.html",
-    "publishedAt": "2026-12-03T00:40:35Z",
-    "source": "Prtimes.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "化粧品・医薬部外品メーカー向け｜包材（版下）の全成分表示と効能効果の表現をAIで二次チェックする方法をまとめたレポート【2026年12月版】",
-    "description": "[株式会社OptiMax]\n株式会社OptiMax（本社：東京都文京区、代表取締役CEO：大須賀彰太、以下「当社」）は、化粧品・医薬部外品メーカー向けに「包材（版下）の全成分表示と効能効果の表現をAIで二次チェックする方法をまとめたレポ...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000036.000174045.html",
-    "publishedAt": "2026-12-03T00:40:35Z",
-    "source": "Prtimes.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "自動車部品商向け｜ベテラン頼みの適合確認を判断表に書き出し、AIで品番を絞り込む方法をまとめたレポート【2026年12月版】",
-    "description": "[株式会社OptiMax]\n株式会社OptiMax（本社：東京都文京区、代表取締役CEO：大須賀彰太、以下「当社」）は、自動車部品商向けに「ベテラン頼みの適合確認を判断表に書き出し、AIで品番を絞り込む方法をまとめたレポート」の2026年12...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000032.000174045.html",
-    "publishedAt": "2026-12-03T00:40:35Z",
-    "source": "Prtimes.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "チーム向けAIエージェント「TANKA」、AIアシスタントに“電話”で進捗確認と指示ができる新機能「アシスタント通話」を提供開始",
-    "description": "[MoreClick株式会社]\nチーム向けAIエージェント「TANKA」を日本で提供するTANKA Japan合同会社（東京都港区）は、AIアシスタントに音声通話で仕事の進捗を確認し、指示を出せる新機能「TANKA アシスタント通話」（以下「アシスタント...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000007.000193094.html",
-    "publishedAt": "2026-12-03T00:40:35Z",
-    "source": "Prtimes.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "【AI】【クラウド不要】自分のパソコンでAIを動かす時代へ、クラウド不要の小型AIコンピューターDFRobot『LattePanda Sigma 2』のご紹介",
-    "description": "[アスメック株式会社]\n[画像1: https://prcdn.freetls.fastly.net/release_image/192361/72/192361-72-5b88d6048ada23abfa356d21f763a148-900x488.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
-    "url": "https://prtimes.jp/main/html/rd/p/000000072.000192361.html",
-    "publishedAt": "2026-12-03T00:36:43Z",
-    "source": "Prtimes.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "HPE、ソブリン対応の「エージェント型企業の設計図」を示す--NVIDIAとAMDの二刀流",
-    "description": "HPEはスペインで開催した「Discover」イベントで、ソブリン（主権）にフォーカスする企業のためのAIプラットフォームの新たな展開を多数発表した。",
-    "url": "https://japan.zdnet.com/article/35255749/",
-    "publishedAt": "2026-12-03T00:26:00Z",
-    "source": "ZDNet",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "Google、｢Google Home Premium｣により安価な｢Lite｣プランを導入か",
-    "description": "GoogleのAI「Gemini」を活用してスマートホーム（カメラ、スピーカー、ディスプレイなど）の防犯・自動化・対話機能を拡張する有料サブスクリプションサービス「Google Home Premium」に、新たに「Lite」プランが登場す",
-    "url": "https://taisy0.com/2026/12/03/231242.html",
-    "publishedAt": "2026-12-03T00:22:59Z",
-    "source": "Taisy0.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "ソニー、カメラ撮影の証明サービス開始　AI生成画像との判別に活用 - 日本経済新聞",
-    "description": "https://www.nikkei.com/article/DGXZQOUC023RM0S6A201C2000000/?n_cid=SNSTH001&n_tw=1796198637&utm_id=97760_v0_s00_e0_tv4",
-    "url": "https://itokoichi.hatenadiary.com/entry/2026/12/03/091041",
-    "publishedAt": "2026-12-03T00:10:41Z",
-    "source": "Hatenadiary.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-    "url": "https://openai.com/business/customer-stories/leave-a-nest",
-    "publishedAt": "Wed, 02 Dec 2026 20:00:00 GMT",
-    "source": "OpenAI News",
+    "title": "アキバお買い得価格情報（速報版） 【 調査日：2026年12月3日 】",
+    "description": "MSI指定のGeForce RTX 5070 Ti/5070/5060 Ti/5060を購入した人には先着で10,000円分のSteam Walletをプレゼント(先着200名)。",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/2161797.html",
+    "publishedAt": "2026-12-03T15:20:00Z",
+    "source": "Impress.co.jp",
     "category": "AI News",
     "importance": 5,
-    "type": "rss"
+    "type": "newsapi"
   },
   {
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "description": "",
-    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "publishedAt": "Tue, 01 Dec 2026 17:01:46 +0000",
-    "source": "Google DeepMind News",
+    "title": "(腦 12/4) e⒢3.1.16篁ュPxHlpa64.sys ...",
+    "description": "(腦 12/4) e⒢3.1.16篁ュPxHlpa64.sysゃ若皿喝鴻祉ュャ」鐚崑S鐚ｃindows㍽儀粋昭綵⑱吾潟ゃ若Adobe Photoshop Elements 9プoxioCorelSonicｃケ昭帥「吾潟❼\r\n \ncPxHlpa64.sysv3.1.17篁ラс桁襲帥⒢ \r\n <li>\r\n 026綛1PxHlpa64.sys鐚indows 11贋緇筝祟蜆腴с腆肴紫劫/a> (㍾ぞE絎卦 11/21) \r\n <li> Windows Update緇Windows 11儀⒢⒢PxHlpa64.sys散 (…",
+    "url": "http://www.st.ryukoku.ac.jp/~kjm/security/memo/2026/12.html#20261204__pxhlpa64sys",
+    "publishedAt": "2026-12-03T15:00:00Z",
+    "source": "Ryukoku.ac.jp",
     "category": "AI News",
     "importance": 5,
-    "type": "rss"
+    "type": "newsapi"
   },
   {
-    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "publishedAt": "Tue, 01 Dec 2026 16:58:29 +0000",
-    "source": "Google DeepMind News",
+    "title": "アップル、2026年「App Store Awards」受賞作17本を発表――「アークナイツ：エンドフィールド」など",
+    "description": "アップルは3日、2026年の「App Store Awards」受賞作17本を発表した。全世界のApp Storeエディターが45本のファイナリストから、技術面やデザイン、実生活への影響を基準に各プラットフォームの代表作を選出した。",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2161815.html",
+    "publishedAt": "2026-12-03T14:42:11Z",
+    "source": "Impress.co.jp",
     "category": "AI News",
     "importance": 5,
-    "type": "rss"
+    "type": "newsapi"
   },
   {
-    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-    "description": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-    "publishedAt": "Tue, 24 Nov 2026 13:07:53 +0000",
-    "source": "Google DeepMind News",
+    "title": "【正論】ひろゆき「ホームドアどうこう言ってる人、何で包丁禁止って言わないの？」",
+    "description": "1:それでも動く名無し 2026/12/03(木) 15:47:24.24 ID:lFZLEkgQ0\n ひろゆき氏「『包丁で人を殺したかった』という犯人がいたら日本中で包丁禁止する派閥の方も居るんですね」 https://news.yahoo.co.jp/articles/f1050253b82210f42d15e6964a43427ab7662da8 \n「包丁で人を...",
+    "url": "https://itsoku.org/archives/63643855.html",
+    "publishedAt": "2026-12-03T14:40:37Z",
+    "source": "Itsoku.org",
     "category": "AI News",
     "importance": 5,
-    "type": "rss"
+    "type": "newsapi"
   },
   {
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "description": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-    "publishedAt": "Mon, 23 Nov 2026 16:59:40 +0000",
-    "source": "Google DeepMind News",
-    "category": "AI News",
-    "importance": 5,
-    "type": "rss"
-  },
-  {
-    "title": "Introducing Gemini 4 Neon",
-    "description": "",
-    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-    "publishedAt": "Wed, 18 Nov 2026 21:35:43 +0000",
-    "source": "Google DeepMind News",
-    "category": "AI News",
-    "importance": 5,
-    "type": "rss"
-  },
-  {
-    "title": "iMac（M4）のシルバーが5.3万円オフ、27.3万円。M6が出ても、16GBで足りるならこれで十分",
-    "description": "AmazonでiMac（M4）のシルバー（16GBメモリ、512GB SSD）が325,800円から273,146円になり、16％オフ。24GBメモリのグリーンは361,800円から334,142円の8％オフ。M6が出ていても文書作成や写真整理が中心ならM4で足りる人に向けて、選び方を紹介する。\nThe post iMac（M4）のシルバーが5.3万円オフ、27.3万円。M6が出ても、16GBで足りるならこれで十分 first appeared on ゴリミー. 【もっと読む】",
-    "url": "https://gori.me/sale/peripheral-sale/173345",
-    "publishedAt": "2026-12-03T00:45:37Z",
+    "title": "App Store Awards 2026、17作品が受賞。人気のsetlogと「認知症の目線」ゲームも",
+    "description": "App Store Awards 2026の受賞17作品を部門ごとに紹介する。カルチャーインパクト部門には、毎日1000万人が使う動画共有アプリ「setlog」と、認知症の人の目線をボタン操作で体験するゲーム「ダレカレ」が選ばれた。両作品の開発者に聞いた、作った理由や仕組み、広がり方も掘り下げる。\nThe post App Store Awards 2026、17作品が受賞。人気のsetlogと「認知症の目線」ゲームも first appeared on ゴリミー. 【もっと読む】",
+    "url": "https://gori.me/apps/iphone-app-news/173372",
+    "publishedAt": "2026-12-03T14:35:31Z",
     "source": "Gori.me",
     "category": "AI News",
     "importance": 5,
     "type": "newsapi"
   },
   {
-    "title": "SNS INSIDER PVT. LTD.ピッチ系炭素繊維市場、2035年までに15億5,000万米ドルに拡大予測｜航空宇宙・防衛、半導体冷却、先端複合材料の需要増加が成長を牽引",
-    "description": "市場調査・コンサルティング企業のSNS Insiderは、世界の「ピッチ系炭素繊維市場（Pitch-Based Carbon Fiber Market）」に関する最新調査レポートを発表しました。同レポートによると、市場規模は2025年に約9億米ドルと評価され、2026年には9億5,000万米ドル、2035年までに約15億5,000万米ドルに達すると予測されていま...",
-    "url": "https://japan.cnet.com/release/31229287/",
-    "publishedAt": "2026-12-03T00:30:00Z",
-    "source": "CNET",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "【レポート】 CON203-R Fundamentals to scale Kubernetes across your organizationに参加してきました",
-    "description": "AWS re:Invent 2026のワークショップ「CON203-R」に参加し、Amazon EKSを使ってKubernetesの基礎から実装までを学んできました。今回は、ワークショップの内容と実際に手を動かして学んだことを紹介します。",
-    "url": "https://dev.classmethod.jp/articles/reinvent2026-con203-kubernetes-fundamentals-eks/",
-    "publishedAt": "2026-12-03T00:18:07Z",
-    "source": "Classmethod.jp",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "[レポート] Amazon Connectでチャットから音声・画面共有まで会話を途切れさせずに連携するワークショップ #BIZ321 #AWSreInvent",
-    "description": "AWS re:Invent 2026 の Amazon Connect ワークショップに参加し、チャット・音声・画面共有を1つの会話として連携させる仕組みを試してみました。長いフォームで行き詰まった顧客が、同じ説明を繰り返さずに支援を受ける体験について、実際の操作感をレポートします。",
-    "url": "https://dev.classmethod.jp/articles/aws-reinvent-2026-biz321-amazon-connect/",
-    "publishedAt": "2026-12-03T00:15:07Z",
-    "source": "Classmethod.jp",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "Androidマルウェアによる不正送金や不正決済が起きる仕組みを理解する - NTT docomo Business Engineers' Blog",
-    "description": "この記事は、NTT docomo Business Advent Calendar 2026 3日目の記事です。 みなさんこんにちは、イノベーションセンターの益本(@masaomi346)です。 Network Analytics for Security (以下、NA4Sec) プロジェクトのメンバーとして活動しています。 この記事では、ここ最近流行っているAndroidマルウェアによる不正送金や不正決済の裏側について、注意喚起を兼ねて紹介します。 ぜひ最後まで読んでみてください。 Androidマルウェアによ…",
-    "url": "https://engineers.ntt.com/entry/202612-adventcalender-day3/entry",
-    "publishedAt": "2026-12-03T00:14:03Z",
-    "source": "Ntt.com",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "リンクやQRコードを開く前に調べる！　iPhoneアプリ『PIIFirewall チェクリン』提供開始",
-    "description": "M-DEEP株式会社は12月2日、メールやSMSのリンク、QRコードの行き先を開く前に調べるiPhoneアプリ『PIIFirewall チェクリン』をApp Storeで公開したと発表しました。 届いたリンクを長押しして「共有」から選ぶか、",
-    "url": "https://www.appbank.net/2026/12/03/iphone-news/3186842.php",
-    "publishedAt": "2026-12-03T00:10:00Z",
-    "source": "Appbank.net",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "株式会社グローバルインフォメーションスマートホームセキュリティの世界市場 2026年～2030年",
-    "description": "株式会社グローバルインフォメーション（所在地：神奈川県川崎市、代表者：樋口 荘祐）は、市場調査レポート「スマートホームセキュリティの世界市場 2026年～2030年」（TechNavio）の販売を12月3日より開始しました。グローバルインフォメーションはTechNavioの日本における正規代理店です。",
-    "url": "https://japan.cnet.com/release/31229411/",
-    "publishedAt": "2026-12-03T00:00:00Z",
-    "source": "CNET",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "株式会社グローバルインフォメーション段ボールの世界市場 2026年～2030年",
-    "description": "株式会社グローバルインフォメーション（所在地：神奈川県川崎市、代表者：樋口 荘祐）は、市場調査レポート「段ボールの世界市場 2026年～2030年」（TechNavio）の販売を12月3日より開始しました。グローバルインフォメーションはTechNavioの日本における正規代理店です。",
-    "url": "https://japan.cnet.com/release/31229428/",
-    "publishedAt": "2026-12-03T00:00:00Z",
-    "source": "CNET",
+    "title": "「努力厨」ってマジで消滅したよな",
+    "description": "1 ： 以下、？ちゃんねるからVIPがお送りします ：2026/12/02(水) 14:51:17.562.net人生なんて実家の太さと遺伝ゲーだろみたいな論調がいつの間にか主流になった感がある2 ： 以下、？ちゃんねるからVIPがお送りします ：2026/12/02(水) 14:51:47.368.net努力できる才能3 ： ...",
+    "url": "http://matometanews.com/archives/2123929.html",
+    "publishedAt": "2026-12-03T14:28:00Z",
+    "source": "Matometanews.com",
     "category": "AI News",
     "importance": 5,
     "type": "newsapi"
