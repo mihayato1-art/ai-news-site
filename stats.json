@@ -1,10 +1,10 @@
 {
-  "totalArticles": 35,
+  "totalArticles": 30,
   "todayArticles": 0,
   "highImportanceCount": 3,
-  "mediumImportanceCount": 19,
-  "lowImportanceCount": 13,
-  "averageImportance": "6.0",
+  "mediumImportanceCount": 22,
+  "lowImportanceCount": 5,
+  "averageImportance": "6.2",
   "sourceStats": [
     {
       "source": "OpenAI News",
@@ -15,42 +15,42 @@
       "count": 5
     },
     {
-      "source": "Google DeepMind News",
-      "count": 5
-    },
-    {
-      "source": "Afpbb.com",
+      "source": "Itmedia.co.jp",
       "count": 4
     },
     {
-      "source": "Classmethod.jp",
+      "source": "Livedoor.com",
+      "count": 3
+    },
+    {
+      "source": "Prtimes.jp",
       "count": 2
     },
     {
-      "source": "Diamond.jp",
+      "source": "Agora-web.jp",
       "count": 2
     },
     {
-      "source": "4gamer.net",
-      "count": 2
-    },
-    {
-      "source": "Livedoor.biz",
+      "source": "World-fusigi.net",
       "count": 1
     },
     {
-      "source": "Itmedia.co.jp",
+      "source": "Developers.gmo.jp",
       "count": 1
     },
     {
-      "source": "Hatenablog.com",
+      "source": "Suzukikenichi.com",
+      "count": 1
+    },
+    {
+      "source": "Wired.jp",
       "count": 1
     }
   ],
   "categoryStats": [
     {
       "category": "AI News",
-      "count": 35
+      "count": 30
     }
   ],
   "totalTools": 6,
@@ -58,7 +58,7 @@
   "weeklyStats": [
     {
       "date": "2026/12/1",
-      "articleCount": 2,
+      "articleCount": 0,
       "highImportanceCount": 0
     },
     {
@@ -92,8 +92,8 @@
       "highImportanceCount": 0
     }
   ],
-  "lastUpdated": "2026-12-07T07:40:01.668Z",
-  "updateTime": "2026/12/7 7:40:01",
+  "lastUpdated": "2026-12-07T22:23:43.079Z",
+  "updateTime": "2026/12/7 22:23:43",
   "systemInfo": {
     "version": "1.0.0",
     "autoUpdate": true,
@@ -109,24 +109,16 @@
       "2024/3/20": 2,
       "2024/3/18": 1,
       "2026/12/6": 20,
-      "2024/3/29": 1,
-      "2026/12/1": 2,
-      "2026/11/24": 1,
-      "2026/11/23": 1,
-      "2026/11/18": 1
+      "2024/3/29": 1
     },
     "topKeywords": [
       {
         "keyword": "AI",
-        "count": 22
+        "count": 25
       },
       {
         "keyword": "Google",
-        "count": 7
-      },
-      {
-        "keyword": "人工知能",
-        "count": 3
+        "count": 5
       },
       {
         "keyword": "OpenAI",
@@ -135,13 +127,21 @@
       {
         "keyword": "ChatGPT",
         "count": 1
+      },
+      {
+        "keyword": "人工知能",
+        "count": 1
+      },
+      {
+        "keyword": "Microsoft",
+        "count": 1
       }
     ],
     "trendingTopics": [],
     "qualityMetrics": {
       "articlesWithSummary": 0,
-      "averageTitleLength": 53.6,
-      "sourceDiversity": 17
+      "averageTitleLength": 52.266666666666666,
+      "sourceDiversity": 15
     }
   }
 }
