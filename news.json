@@ -1,5 +1,15 @@
 [
   {
+    "title": "OpenAI、Macを音声・文字で直接操作する「Skydive」を公開",
+    "description": "OpenAIは、音声や文字の指示でMacを直接操作する「Skydive」の提供を開始しました。ChatGPTが画面を見ながら複数のアプリを操作する機能で、日本ではChatGPT ProとBusiness Premiumが…",
+    "url": "https://www.danshihack.com/2026/12/16/junp/openai-skydrive.html",
+    "publishedAt": "2026-12-15T15:00:25Z",
+    "source": "Danshihack.com",
+    "category": "AI News",
+    "importance": 10,
+    "type": "newsapi"
+  },
+  {
     "title": "How Deutsche Telekom turns conversation into connection",
     "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -18,16 +28,6 @@
     "category": "AI News",
     "importance": 8,
     "type": "rss"
-  },
-  {
-    "title": "「世界に一つだけ…」乃木坂46風のドレスで降臨、ゴルフ界の“アイドル”菅沼菜々が仰天告白「ChatGPTです」【JLPGA表彰式】",
-    "description": "JLPGAアワード2026日本女子プロゴルフ協会（JLPGA）は15日、都内のホテルで年間表彰式「JLPGAアワード2026」を開催した。優勝者、部門受賞者らが集う式で、各選手は早朝に会場入りしてドレスアップ。ゴルフ界の“アイドル”菅沼菜々（あいおいニッセイ同和損保）は、赤でまとめた。デザインはAIのChatGPTに任せたという。コンセプトは自身が大好きな乃木坂46風。記者から「特注ですか」と問われると、こう返した。「デザインをチャッピー（ChatGPT）に作ってもらいました。全文THE ANSWER 12月15…",
-    "url": "https://news.livedoor.com/article/detail/33066617/",
-    "publishedAt": "2026-12-15T10:33:00Z",
-    "source": "Livedoor.com",
-    "category": "AI News",
-    "importance": 8,
-    "type": "newsapi"
   },
   {
     "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
@@ -60,6 +60,26 @@
     "type": "rss"
   },
   {
+    "title": "EU、AIによる解雇を禁止へ　働き手の｢脳データ｣集めた労務管理も",
+    "description": "欧州連合（EU）の行政を担う欧州委員会は15日、AI（人工知能）による解雇の禁止などを盛り込んだクオリティージョブ法案を提案した。デジタル技術による労働管理が強まっていることに対応し、働き手を守る。…",
+    "url": "https://www.asahi.com/articles/ASVDH51JMVDHUHBI02GM.html",
+    "publishedAt": "2026-12-15T15:38:10Z",
+    "source": "Asahi.com",
+    "category": "AI News",
+    "importance": 7,
+    "type": "newsapi"
+  },
+  {
+    "title": "「まだ考察書いてないから待って」仮に今ChatGPTが停止したら、全国の卒論作業が止まってしまうのではないか",
+    "description": "Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとすることを目指しています。詳しくは編集方針をご覧ください。",
+    "url": "https://togetter.com/li/2784210",
+    "publishedAt": "2026-12-15T15:20:30Z",
+    "source": "Togetter.com",
+    "category": "AI News",
+    "importance": 7,
+    "type": "newsapi"
+  },
+  {
     "title": "The judgement bubble",
     "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
     "url": "https://openai.com/index/the-judgement-bubble",
@@ -74,16 +94,6 @@
     "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
     "url": "https://openai.com/index/enterprise-ai-in-2027",
     "publishedAt": "Tue, 15 Dec 2026 06:00:00 GMT",
-    "source": "OpenAI News",
-    "category": "AI News",
-    "importance": 6,
-    "type": "rss"
-  },
-  {
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT",
     "source": "OpenAI News",
     "category": "AI News",
     "importance": 6,
@@ -110,191 +120,181 @@
     "type": "rss"
   },
   {
-    "title": "AIエージェントだけの部署、現実でついに爆誕！AI同士で評価→リストラもある模様ｗｗｗｗｗ",
-    "description": "AIエージェントだけの部署、現実でついに爆誕！AI同士で評価→リストラもある模様ｗｗｗｗｗ - オレ的ゲーム速報の記事",
-    "url": "https://jin115.com/archives/52464362.html",
-    "publishedAt": "2026-12-15T11:30:28Z",
-    "source": "Jin115.com",
+    "title": "AIも人間も巧みに使いこなす「優れたリーダー」の共通点とは？ 行動経済学者・大竹文雄氏が解説 - ニュース・経営",
+    "description": "AIの進化により、人間が担うべき仕事が改めて問われている。その見極めを難しくするのが、過去の成功体験や直感によるバイアスだ。行動経済学の第一人者・大竹文雄氏の『思い込みの経済学』（中央公論新社）から一部を抜粋。ビジネスの現場に潜む「思い込み」を検証する。人間とAIのチームを率いる実験で、優れたリーダーには共通する特徴が見られた。一方、人間のチームにだけ効果を発揮した働きかけもあった。その違いはどこにあるのか。",
+    "url": "https://jbpress.ismedia.jp/articles/-/98104",
+    "publishedAt": "2026-12-15T19:00:00Z",
+    "source": "Ismedia.jp",
     "category": "AI News",
     "importance": 6,
     "type": "newsapi"
   },
   {
-    "title": "エピックゲームズCOO「GTA6レベルのゲームもAIなら数か月で作れるんですけど？」→ 炎上",
-    "description": "エピックゲームズCOO「GTA6レベルのゲームもAIなら数か月で作れるんですけど？」→ 炎上の記事ページ",
-    "url": "http://blog.esuteru.com/archives/10594625.html",
-    "publishedAt": "2026-12-15T11:30:01Z",
-    "source": "Esuteru.com",
+    "title": "確信した。「日本人はAIに対する考え方を間違えている」 - Qiita",
+    "description": "突拍子もないタイトルにたどり着いた元となった計算式がこれ。 日本人は労働生産性が低いと言われている昨今、本当にそうなの？と調べたことがきっかけでした。 出典：公益財団法人 日本生産性本部「労働生産性の国際比較 2025（概要版PDF）」 ふざけたタイトル、内容ですが、最後までお読みいただけると嬉しいです。 日...",
+    "url": "https://qiita.com/stella44/items/e477bcd2042477273b66",
+    "publishedAt": "2026-12-15T17:46:17Z",
+    "source": "Qiita.com",
     "category": "AI News",
     "importance": 6,
     "type": "newsapi"
   },
   {
-    "title": "Google、Gmailなどへの他社AIのアクセスを規制　指定の接続方法を義務化",
-    "description": "Googleは2027年2月1日から、外部のAIエージェントがGmailやGoogleドライブのデータを取得する際に、同社が指定する接続先の利用を義務付ける。Googleの生成AI「Gemini」以外でも、指定の方法で接続すればメールやファイルを検索できる。",
-    "url": "https://japan.cnet.com/article/35256400/",
-    "publishedAt": "2026-12-15T11:20:00Z",
-    "source": "CNET",
+    "title": "AI時代のデータ基盤のつくり方 - 経営を動かすデータ基盤とAI時代のデータエンジニアの戦い方 -",
+    "description": "2026年12月15日\r\n\r\n3社が語る、AI利活用を見据えたデータ基盤の整備と運用\r\n主催 : レバテックLAB\r\n\r\nhttps://levtechlab.connpass.com/event/411574/",
+    "url": "https://speakerdeck.com/gappy50/kurashiru-data-ontology",
+    "publishedAt": "2026-12-15T16:32:20Z",
+    "source": "Speakerdeck.com",
     "category": "AI News",
     "importance": 6,
     "type": "newsapi"
   },
   {
-    "title": "この時代に作ってもAI言われそうだけど映画「イルカがせめてきたぞっ！」 イルカに条みちるも出演",
-    "description": "1 ： 百武彗星(東京都) ：2026/12/15(火) 16:44:28.13 ID:2bTbGMvb0https://youtu.be/fw-UXc6qJFg?si=AzOBQJ5PFBVJv99Y転載元スレッド：https://hayabusa3.2ch.sc/test/read.cgi/news/1797320668/",
-    "url": "http://matometanews.com/archives/2124332.html",
-    "publishedAt": "2026-12-15T11:09:00Z",
+    "title": "次の恋は、ずっと続く恋♡クリスピー・クリーム・ドーナツ付き「安定職or年収500万円以上or大卒男性」個室スタイル/WhiteKey AI Matching／マッチングあり",
+    "description": "2027年1月16日(土) 16:30〜18:00（受付開始 16:15）に、新宿｜コンファレンス東京で開催する婚活パーティーです。対象は男性 30〜44歳 / 女性 29〜43歳・独身です。参加費は男性 5,500円 / 女性 700円です。本人確認は、当日受付で、公的証明書（運転免許証やマイナンバーカードなど）により満年齢を確認します。主催者情報はホワイトキーです。予約受付はmachicon JAPAN（運営：株式会社リンクバル）です。",
+    "url": "https://machicon.jp/events/WkuaPE/",
+    "publishedAt": "2026-12-15T16:01:04Z",
+    "source": "Machicon.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "2027年、幸せな恋を始めよう♡ときめきも安心感も叶える「公務員・大手企業・専門職男性×贅沢いちごSweets」 個室スタイル/White Key AI Matching/マッチングあり",
+    "description": "2027年1月16日(土) 12:00〜13:30（受付開始 11:45）に、新宿｜コンファレンス東京で開催する婚活パーティーです。対象は男性 29〜41歳 / 女性 28〜40歳・独身です。参加費は男性 5,500円 / 女性 700円です。本人確認は、当日受付で、公的証明書（運転免許証やマイナンバーカードなど）により満年齢を確認します。主催者情報はホワイトキーです。予約受付はmachicon JAPAN（運営：株式会社リンクバル）です。",
+    "url": "https://machicon.jp/events/27LotB/",
+    "publishedAt": "2026-12-15T16:01:01Z",
+    "source": "Machicon.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "Adobe 拷 (ColdFusion, Experience Manager, Illustrator, Commerce, Bridge, AEM Forms, Dreamweaver, InCopy, Acrobat and Reader, InDesign eMudhra-related certificate trust issues) (Adobe, 2026.12.08)",
+    "description": "old news с㏍\nAI ｃｃ茵篆③\r\n\n\nh 10 篁吟\n\r\n <table>\n\n<tr> <th>絲乗院茖遵 / 眼</th> <th>ID / 帥、lt;/th> <th>⒤綺(Priority)</th>\n</th></tr>\n\r\n\n\n<tr> <td>ColdFusion</td> <td>APSB26-192</td> <td>Priority 2</td>\n</tr>\n<tr> <td>Experience Manager</td> <td>APSB26-236</td> <td>Priorit…",
+    "url": "http://www.st.ryukoku.ac.jp/~kjm/security/memo/2026/12.html#20261216_",
+    "publishedAt": "2026-12-15T15:00:00Z",
+    "source": "Ryukoku.ac.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "【DXSQUARE】新着記事「チャットで聞くだけで終わらせない生成AIの業務活用入門 ～会議記録が自動で貯まる”自分専用RAG”構築ガイド～」を公開しました",
+    "description": "",
+    "url": "https://dx.ipa.go.jp/ai-rag",
+    "publishedAt": "2026-12-15T15:00:00Z",
+    "source": "Ipa.go.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "( Watch, 12/15)AI ❼竇ソ礫",
+    "description": "セキュリティホール memo - 各種 OS のセキュリティホールの備忘録",
+    "url": "http://www.st.ryukoku.ac.jp/~kjm/security/memo/2026/12.html#20261216__aifont",
+    "publishedAt": "2026-12-15T15:00:00Z",
+    "source": "Ryukoku.ac.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "[みんなのケータイ]AIエージェントとも相性のいいフォルダブルスマホ",
+    "description": "各社がAIエージェントのサービスを次々と導入しており、その中身も進化している。その多くがスマホからも操作可能。",
+    "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2164553.html",
+    "publishedAt": "2026-12-15T15:00:00Z",
+    "source": "Impress.co.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "Irodori-TTSのdecoderを蒸留し、最大11倍高速化したモデルを公開します！",
+    "description": "こんにちは、26卒で新卒入社し、現在IT本部AI・データ戦略統括部データサイエンス技術開発部MLイノベーショングループに所属している佐藤です。\n私たちのチームでは、DeNA のスタートアップスタジオ BAKERU と一緒に音声対話に関連する技術開発を行っており、同時に公開した 記事 では Irodori-TTS を 4 ステップと 2 ステップに蒸留した結果を紹介しています。本記事では、Irodori-TTS の後段で潜在表現を波形に戻す decoder を、TTS が生成した音声だけを使って小さなモデルへ蒸留し…",
+    "url": "https://engineering.dena.com/blog/2026/12/irodori-decoder-distill/",
+    "publishedAt": "2026-12-15T15:00:00Z",
+    "source": "Dena.com",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "劣化の少ない Irodori-TTS の 2・4 ステップ蒸留モデルを公開！最新の v5-Small にも対応",
+    "description": "こんにちは、26 卒で新卒入社し、現在 IT本部 AI・データ戦略統括部 データサイエンス技術開発部 MLイノベーショングループに所属している佐藤です。\n私たちのチームでは、DeNA のスタートアップスタジオ BAKERU と一緒に音声対話に関連する技術開発を行っており、チームメンバーが先日公開した 記事 では音声認識（ASR）を扱いました。本記事では、オープンな日本語の音声合成（TTS）モデルである Irodori-TTS を 4 ステップと 2 ステップに蒸留し、作者が公式に配布している MeanFlow の…",
+    "url": "https://engineering.dena.com/blog/2026/12/irodori-tts-pdd-distillation/",
+    "publishedAt": "2026-12-15T15:00:00Z",
+    "source": "Dena.com",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "Clate 0.7 Betaをリリース",
+    "description": "このブログは「Clate 0.7 Beta Released」の抄訳です。 \n \n \nClate 0.7 をリリースしました \n組込み・HMIアプリケーションのユーザーエクスペリエンス全体を設計できる、初のAIネイティブUXデザインツールとして Clateを発表してから1か月あまりが経ちました。この間も開発を進めています。Clate 0.7はベータ版として初の機能アップデートです。コンポーネントとインスタンスの追加、AIアシスタントとMCPサーバーの改善、ユーザーインターフェースの刷新、そしてキャンバスの多数の修…",
+    "url": "https://www.qt.io/ja-jp/blog/clate-0.7-beta-released",
+    "publishedAt": "2026-12-15T14:45:46Z",
+    "source": "Www.qt.io",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "description": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "source": "OpenAI News",
+    "category": "AI News",
+    "importance": 5,
+    "type": "rss"
+  },
+  {
+    "title": "【悲報】にじさんじリスナーさん、「ホロライブsage、にじさんじage」のツイートをしたらホロリスナーにフルボッコにされるｗｗｗ",
+    "description": "これはたまたまだと思うが、某大手事務所所属Vtuberの「雑談」配信を見たら、終始ライブの告知や商品の説明だった。世界はそ...",
+    "url": "https://yaraon-blog.com/archives/310192",
+    "publishedAt": "2026-12-15T17:28:24Z",
+    "source": "Yaraon-blog.com",
+    "category": "AI News",
+    "importance": 5,
+    "type": "newsapi"
+  },
+  {
+    "title": "親子でアートの中に飛び込もう！ チームラボプラネッツに新作《波の塊》　自分の一歩が作品を変える不思議な体験",
+    "description": "",
+    "url": "https://getnews.jp/archives/3761926",
+    "publishedAt": "2026-12-15T16:59:32Z",
+    "source": "Getnews.jp",
+    "category": "AI News",
+    "importance": 5,
+    "type": "newsapi"
+  },
+  {
+    "title": "新時代の営業を提案するEmooove、人事責任者向けフォーラム『INNOVATION LEADERS FORUM For HR 2027 winter』に元ニトリ 採用責任者の永島 寛之 氏が登壇",
+    "description": "[株式会社Emooove]\n[画像1: https://prcdn.freetls.fastly.net/release_image/149623/215/149623-215-87c50a397511ccedf751862258b59162-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000215.000149623.html",
+    "publishedAt": "2026-12-15T16:40:40Z",
+    "source": "Prtimes.jp",
+    "category": "AI News",
+    "importance": 5,
+    "type": "newsapi"
+  },
+  {
+    "title": "トランプさん、習近平を歓待　→　習近平、無視して水筒持参",
+    "description": "1 ： 熱的死(ジパング) [US] ：2026/12/15(火) 18:19:01.89 ID:6XR03WDV0.net◆「米国のコップ」を拒否した習主席…持参の水筒を使用トランプ大統領の手厚い歓待の中で行われたこの日の会議で、習近平主席の意外な行動が確認された。習主席は会議中、10分ほど席を離れ、その...",
+    "url": "http://matometanews.com/archives/2124338.html",
+    "publishedAt": "2026-12-15T15:49:30Z",
     "source": "Matometanews.com",
     "category": "AI News",
-    "importance": 6,
+    "importance": 5,
     "type": "newsapi"
   },
   {
-    "title": "re:Growth 2026 福岡で「AWS re:Invent 2026の生成AIアップデートまとめ」を登壇しました #AWSreInvent",
-    "description": "AWS re:Invent 2026の生成AIアップデートを、エージェントに「任せる・お金を管理する・信頼する」という視点でまとめてre:Growth 2026 福岡で登壇しました。登壇資料と参考ブログを紹介します。",
-    "url": "https://dev.classmethod.jp/articles/regrowth-2026-fukuoka-reinvent-genai-summary/",
-    "publishedAt": "2026-12-15T10:58:39Z",
-    "source": "Classmethod.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "後発でも強いGoogle。自社サービスを武器にしたAIエージェント「Gemini Agent」登場",
-    "description": "Googleが、常時稼働するAIエージェント「Gemini Agent」の提供を開始しました。\n\n今年もAIは大きく進化しましたが、特に注目したいのが後半に登場したパーソナルAIエージェントです。\n\n4月にラジオに出演した際、今年はAIエージェントの年になるといった話をしました。当時注目していたのは、人に代わって買い物などの作業を進めてくれるAIです。\n\nところが、年末になった今、日常的に使っているのは、こちらから依頼する前に必要な仕事に気づき、自律的に行動してくれるAIです。\n\n9月にはMetaの「Muse」や…",
-    "url": "https://mobilelaby.com/blog-entry-why-expectations-are-high-for-google-gemini-agent.html",
-    "publishedAt": "2026-12-15T10:31:51Z",
-    "source": "Mobilelaby.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "【ターコイズS予想オッズ】ジョイフルニュースが予想1番人気",
-    "description": "12月19日に中山競馬場で行われる、第12回ターコイズステークス(3歳上・牝・GIII・芝1600m)に24頭が登録。競馬ファンの予想などを元にnetkeibaが独自に開発したAIによる予想オッズは15日時点で以下のようになっている。 福島牝馬S2着、スワンS5着のジョイフルニュース(牝4、美浦・大竹正博厩舎)が単勝3.8倍で1番人気に推されており、秋華賞2着の実績があるエリカエクスプレス(牝4、栗東・杉山晴紀厩舎)、中山の紫苑Sで重賞初制覇を飾ったマスターソアラ(牝3、美浦・蛯名正義厩舎)全文netkeiba …",
-    "url": "https://news.livedoor.com/article/detail/33066422/",
-    "publishedAt": "2026-12-15T10:30:00Z",
-    "source": "Livedoor.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "次に付き合う人とは、結婚も考えたい♡「高身長or安定職男性♥ゲームで商品券＆コスメプレゼント」着席式全員会話/WhiteKey AI Matching/マッチングあり",
-    "description": "2027年1月30日(土) 17:30〜19:00（受付開始 17:15）に、広島｜チサンホテル広島で開催する婚活パーティーです。対象は男性 25〜39歳 / 女性 25〜37歳・独身です。参加費は男性 5,200円 / 女性 500円です。本人確認は、当日受付で、公的証明書（運転免許証やマイナンバーカードなど）により満年齢を確認します。主催者情報はホワイトキーです。予約受付はmachicon JAPAN（運営：株式会社リンクバル）です。",
-    "url": "https://machicon.jp/events/Ki2SCz/",
-    "publishedAt": "2026-12-15T10:11:42Z",
-    "source": "Machicon.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "「同じ！」が恋のきっかけ♥恋の究極２択「24歳～高身長男性！フィーリングMATCH」着席式全員会話/WhiteKey AI Matching/マッチングあり",
-    "description": "2027年1月23日(土) 15:00〜16:30（受付開始 14:45）に、広島｜チサンホテル広島で開催する婚活パーティーです。対象は男性 24〜37歳 / 女性 24〜36歳・独身です。参加費は男性 5,200円 / 女性 500円です。本人確認は、当日受付で、公的証明書（運転免許証やマイナンバーカードなど）により満年齢を確認します。主催者情報はホワイトキーです。予約受付はmachicon JAPAN（運営：株式会社リンクバル）です。",
-    "url": "https://machicon.jp/events/qAaOQG/",
-    "publishedAt": "2026-12-15T10:11:29Z",
-    "source": "Machicon.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "彼女ファースト♡愛情表現を大切にする男性《大卒以上or安定職》全員と1対1トーク♥着席式全員会話/WhiteKey AI Matching/マッチングあり",
-    "description": "2027年1月16日(土) 15:00〜16:30（受付開始 14:45）に、広島｜チサンホテル広島で開催する婚活パーティーです。対象は男性 25〜38歳 / 女性 24〜37歳・独身です。参加費は男性 5,200円 / 女性 500円です。本人確認は、当日受付で、公的証明書（運転免許証やマイナンバーカードなど）により満年齢を確認します。主催者情報はホワイトキーです。予約受付はmachicon JAPAN（運営：株式会社リンクバル）です。",
-    "url": "https://machicon.jp/events/JyLjHp/",
-    "publishedAt": "2026-12-15T10:11:15Z",
-    "source": "Machicon.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "シャープ、亀山第2工場をルネサスに850億円で売却へ　液晶からパワー半導体の拠点に",
-    "description": "シャープは12月15日、液晶パネルを生産していた亀山第2工場（三重県亀山市）をルネサス エレクトロニクスに850億円で売却すると発表した。ルネサスは同工場で、AIデータセンター向けのパワー半導体を生産する計画だ。",
-    "url": "https://japan.cnet.com/article/35256399/",
-    "publishedAt": "2026-12-15T10:05:00Z",
-    "source": "CNET",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "【データ鯖】HDD、2027年製造分が完売し争奪戦に…一方でSSDは1ヶ月で70%近い暴落",
-    "description": "1 ：ソンブレロ銀河(北海道)[ﾆﾀﾞ] 大手ストレージメーカーのSeagateが2027年に生産を予定しているデータセンター向けHDDの供給枠がすでに埋まっていることが明らかになりました。AIの普及に伴うストレージ需要の拡大を背景にHDDの供給不足が長期化しており、Seagateは販売...",
-    "url": "https://lifehack2ch.livedoor.biz/archives/51934610.html",
-    "publishedAt": "2026-12-15T10:00:26Z",
-    "source": "Livedoor.biz",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "東宝が新高値！ 神戸物産は増配＆中計、ふるさと納税関連は急落/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」12月15日号 - 今日の注目株&相場見通し",
-    "description": "デイリーZAi【今日の注目株&相場見通し】反落、米オラクル好決算も、AI不安は拭えず",
-    "url": "https://diamond.jp/zai/articles/-/1076986",
-    "publishedAt": "2026-12-15T10:00:00Z",
-    "source": "Diamond.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "【2027年予算どうなる？】利上げと積極財政は矛盾？／円安は副作用？／リフレ政策は終了／消費減税でも財源確保できる？／防衛予算､大丈夫？／最悪シナリオはAIバブル？／国債残高が膨らんでも問題ない？ | ビジネス | 東洋経済オンライン",
-    "description": "リフレ政策は金利上昇や円安、積極財政の議論にどうつながっていたのか。これまでの経緯を振り返り、2027年予算や今後の論点を整理する。日銀の金融政策や17分野投資、防衛予算・消費減税の財源は今後どうな…",
-    "url": "https://toyokeizai.net/articles/-/967696?display=b",
-    "publishedAt": "2026-12-15T10:00:00Z",
-    "source": "Toyokeizai.net",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "【日本株】キオクシアは12月22日を過ぎると需給改善か!? AI･半導体株は｢期日向かいの買い｣がおすすめだが、あくまで“逆張り戦略”なので資金管理は厳格に！ - 最下層からの成り上がり投資術！",
-    "description": "現在の日経平均株価や株式市場の状況と今後の見通しについて、アナリストの藤井英敏さんが鋭く分析！  米国株式市場は調整相場が続いており、その影響で日本株も冴えない動きとなっています。米国の株式市場が調整を続けている理由は「米国のインフレが一向に収まらず政策金利の先高観が強いこと」と「ネオクラウド（GPUを貸し出す新興クラウド事業者）のデータセンター建設の遅れをきっかけにAI投資への懸念が再燃したこと」の2つです。一方、「米国がイランに対する軍事行動を縮小するとの観測で原油価格が下落傾向であること」が、米国経済と米国…",
-    "url": "https://diamond.jp/zai/articles/-/1076985",
-    "publishedAt": "2026-12-15T10:00:00Z",
-    "source": "Diamond.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "AIを使ってノンアルコール飲料を本物のお酒の味に近づける試み",
-    "description": "近年は健康に気をつかってお酒ではなくノンアルコール飲料を選ぶ人が増えています。しかし「ノンアルコール飲料はどうしても味に違和感がある」と感じている人もいるはず。ベルギーの研究チームは、AIを用いてノンアルコール飲料で「本物のお酒らしい味わい」を再現しようと試みています。Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages | Nature Communi…",
-    "url": "https://news.livedoor.com/article/detail/33066157/",
-    "publishedAt": "2026-12-15T10:00:00Z",
-    "source": "Livedoor.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "【朝日杯FS予想オッズ】ブラッドバローズが予想1番人気",
-    "description": "12月20日に阪神競馬場で行われる、第78回朝日杯フューチュリティステークス(2歳・牡牝・GI・芝1600m)に19頭が登録。競馬ファンの予想などを元にnetkeibaが独自に開発したAIによる予想オッズは15日時点で以下のようになっている。 デイリー杯2歳Sまで無傷の3連勝を飾ったブラッドバローズ(牡2、栗東・杉山晴紀厩舎)が単勝3.3倍で1番人気に推されており、無傷の2連勝で新潟2歳Sを制したレッチュベルク(牡2、美浦・久保田貴士厩舎)、デビュー3連勝で京王杯2歳Sを制したブルージェイ全文netkeiba 1…",
-    "url": "https://news.livedoor.com/article/detail/33066176/",
-    "publishedAt": "2026-12-15T10:00:00Z",
-    "source": "Livedoor.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "フィジカルAI開発に向けたデータ収集施設がオープン 人がロボットを操作しデータを蓄積 ｢製造業の底上げができたら｣ 名古屋のSTATION Ai",
-    "description": "12月15日、名古屋市昭和区の「STATION Ai」の中に、AIで動くロボット＝フィジカルAIの開発拠点「STATION Ai Data Foundry」がオープンしました。この施設では、実際の工場の設備が再現されています。 【写真を見る】フィジカルAI開発に向けたデータ収集施設がオープン 人がロボットを操作しデータを蓄積 ｢製造業の底上げができたら｣ 名古屋のSTATION Ai 細かい作業をするロボットですが、人が遠隔で操作しています。全文CBC NEWS 12月15日18時43分",
-    "url": "https://news.livedoor.com/article/detail/33066126/",
-    "publishedAt": "2026-12-15T09:43:00Z",
-    "source": "Livedoor.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "約1.15kgで有機EL！ レノボ「Lenovo Yoga Slim 7a Gen 11」は持ち歩きにピッタリ",
-    "description": "持ち歩くノートPCでも、写真や動画の色は妥協したくない。そんな人にピッタリなのがレノボの「Lenovo Yoga Slim 7a Gen 11」だ。",
-    "url": "https://weekly.ascii.jp/elem/000/004/461/4461175/",
-    "publishedAt": "2026-12-15T10:00:00Z",
-    "source": "Ascii.jp",
+    "title": "株式会社スマートバンクを退職します | stenyan[.]dev",
+    "description": "この度 2026/11/30 をもって株式会社スマートバンクを退職しました。なお、転職先についてはまた後日公開すると思います。 スマートバンクに入社したきっかけ 株式会社スマートバンクにエンジニアとして入社しました (stefafafan) - inSmartBank では以下のようなことを書きました。 入社の決め手は主に「事業内容の面白...",
+    "url": "https://stenyan.dev/ja/posts/2026/12/15/leave-smartbank",
+    "publishedAt": "2026-12-15T15:17:40Z",
+    "source": "Stenyan.dev",
     "category": "AI News",
     "importance": 5,
     "type": "newsapi"
