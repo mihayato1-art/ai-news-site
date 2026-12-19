@@ -2,14 +2,10 @@
   "totalArticles": 35,
   "todayArticles": 0,
   "highImportanceCount": 5,
-  "mediumImportanceCount": 20,
-  "lowImportanceCount": 10,
-  "averageImportance": "6.3",
+  "mediumImportanceCount": 17,
+  "lowImportanceCount": 13,
+  "averageImportance": "6.1",
   "sourceStats": [
-    {
-      "source": "Prtimes.com",
-      "count": 9
-    },
     {
       "source": "OpenAI News",
       "count": 5
@@ -23,27 +19,31 @@
       "count": 5
     },
     {
-      "source": "Impress.co.jp",
+      "source": "Classmethod.jp",
       "count": 3
     },
     {
       "source": "Livedoor.com",
+      "count": 3
+    },
+    {
+      "source": "CNET",
       "count": 2
     },
     {
-      "source": "F1-gate.com",
-      "count": 1
-    },
-    {
-      "source": "Itmedia.co.jp",
-      "count": 1
+      "source": "Itsoku.org",
+      "count": 2
     },
     {
       "source": "Appbank.net",
       "count": 1
     },
     {
-      "source": "CNET",
+      "source": "Prtimes.com",
+      "count": 1
+    },
+    {
+      "source": "Livedoor.jp",
       "count": 1
     }
   ],
@@ -92,8 +92,8 @@
       "highImportanceCount": 0
     }
   ],
-  "lastUpdated": "2026-12-19T04:49:25.450Z",
-  "updateTime": "2026/12/19 4:49:25",
+  "lastUpdated": "2026-12-19T14:50:14.694Z",
+  "updateTime": "2026/12/19 14:50:14",
   "systemInfo": {
     "version": "1.0.0",
     "autoUpdate": true,
@@ -113,39 +113,26 @@
     "topKeywords": [
       {
         "keyword": "AI",
-        "count": 25
+        "count": 22
       },
       {
         "keyword": "Google",
-        "count": 8
-      },
-      {
-        "keyword": "OpenAI",
-        "count": 4
+        "count": 6
       },
       {
         "keyword": "ChatGPT",
+        "count": 4
+      },
+      {
+        "keyword": "OpenAI",
         "count": 3
-      },
-      {
-        "keyword": "人工知能",
-        "count": 2
-      },
-      {
-        "keyword": "Meta",
-        "count": 1
       }
     ],
-    "trendingTopics": [
-      {
-        "topic": "自然言語処理",
-        "mentions": 1
-      }
-    ],
+    "trendingTopics": [],
     "qualityMetrics": {
       "articlesWithSummary": 0,
-      "averageTitleLength": 59.31428571428572,
-      "sourceDiversity": 12
+      "averageTitleLength": 57.628571428571426,
+      "sourceDiversity": 17
     }
   }
 }
