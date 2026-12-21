@@ -10,13 +10,23 @@
     "type": "rss"
   },
   {
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2",
-    "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "title": "Introducing OpenAI Voyager",
+    "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "url": "https://openai.com/index/voyager",
+    "publishedAt": "Mon, 21 Dec 2026 14:00:00 GMT",
     "source": "OpenAI News",
     "category": "AI News",
-    "importance": 10,
+    "importance": 8,
+    "type": "rss"
+  },
+  {
+    "title": "The next generation of game development",
+    "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "publishedAt": "Mon, 21 Dec 2026 05:44:00 GMT",
+    "source": "OpenAI News",
+    "category": "AI News",
+    "importance": 8,
     "type": "rss"
   },
   {
@@ -30,14 +40,14 @@
     "type": "rss"
   },
   {
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
-    "source": "OpenAI News",
+    "title": "iPhoneのサイドボタンからSiriを排除。ChatGPTやClaudeを即呼べる神アプリ「HeyAny」登場",
+    "description": "札幌のアプリ開発会社ラッコの代表、若林大悟さんは12月18日、iPhoneのサイドボタンから好きなAIに話しかけられるアプリ「HeyAny」をリリースしたとXで発表しました。若林さんは「Siri以外のAIをサイドボタンから呼び出したい人はぜひ！」と投稿しています。\n\niPhoneのサイドボタンから、好きなAIにすぐ話しかけられるアプリ「HeyAny」をリリースしました！\n\n・音声をその場で文字にして、好きなAIアプリへすぐ渡せる\n・ショートカット経由で、Muse・ChatGPT・Claude・Gemini・Gro…",
+    "url": "https://smhn.info/202612-heyany-iphone-side-button-ai",
+    "publishedAt": "2026-12-20T14:08:51Z",
+    "source": "Smhn.info",
     "category": "AI News",
     "importance": 8,
-    "type": "rss"
+    "type": "newsapi"
   },
   {
     "title": "AutoBNN: Probabilistic time series forecasting with compositional bayesian neural networks",
@@ -70,36 +80,6 @@
     "type": "rss"
   },
   {
-    "title": "航空管制業務の一部をAIに移行と報道、米連邦航空局は否定",
-    "description": "【12月20日 AFP】米連邦航空局の当局者らが、人間の航空管制官が担う業務の一部を人工知能に任せる計画を推進していると、米紙ニューヨーク・タイムズが報じた。FAAは19日、この報道を否定した≫続きを読む",
-    "url": "https://www.afpbb.com/articles/-/3668237",
-    "publishedAt": "2026-12-20T04:11:00Z",
-    "source": "Afpbb.com",
-    "category": "AI News",
-    "importance": 7,
-    "type": "newsapi"
-  },
-  {
-    "title": "2026年の科学環境ニュース　2年連続ノーベル賞、熊本地震、AI",
-    "description": "日本の研究者が2年連続でノーベル賞を受賞した2026年。人類が約半世紀ぶりに月に向かい、人工知能（AI）が数学界を揺るがした。酷暑の中で自然災害が相次ぎ、原発での不正も判明した。科学・環境分野の主な…",
-    "url": "https://www.asahi.com/articles/ASVDK254MVDKUTFL019M.html",
-    "publishedAt": "2026-12-20T04:00:00Z",
-    "source": "Asahi.com",
-    "category": "AI News",
-    "importance": 7,
-    "type": "newsapi"
-  },
-  {
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-    "url": "https://openai.com/business/customer-stories/qodo",
-    "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
-    "source": "OpenAI News",
-    "category": "AI News",
-    "importance": 6,
-    "type": "rss"
-  },
-  {
     "title": "Generative AI to quantify uncertainty in weather forecasting",
     "description": "Posted by Lizao (Larry) Li, Software Engineer, and Rob Carver, Research Scientist, Google Research\n\n\n\n\nAccurate weather forecasts can have a direct impact on people’s lives, from helping make routine decisions, like what to pack for a day’s activities, to informing urgent actions, for example, protecting people in the face of hazardous weather conditions. The importance of accurate and timely weather forecasts will only increase as the climate changes. Recognizing this, we at Google have been investing in weather and climate research to help ensure that the forecasting technology of tomorrow can meet the demand for reliable weather information. Some of our recent innovations include MetNet-3, Google's high-resolution forecasts up to 24-hours into the future, and GraphCast, a weather model that can predict weather up to 10 days ahead.\n\n \n\n\nWeather is inherently stochastic. To quantify the uncertainty, traditional methods rely on physics-based simulation to generate an ensemble of forecasts. However, it is computationally costly to generate a large ensemble so that rare and extreme weather events can be discerned and characterized accurately.  \n\n\nWith that in mind, we are excited to announce our latest innovation designed to accelerate progress in weather forecasting, Scalable Ensemble Envelope Diffusion Sampler (SEEDS), recently published in Science Advances. SEEDS is a generative AI model that can efficiently generate ensembles of weather forecasts at scale at a small fraction of the cost of traditional physics-based forecasting models. This technology opens up novel opportunities for weather and climate science, and it represents one of the first applications to weather and climate forecasting of probabilistic diffusion models, a generative AI technology behind recent advances in media generation.\n\n \n\nThe need for probabilistic forecasts: the butterfly effect\nAmerican Association for the Advancement of Science meeting in Washington, D.C., MIT meteorology professor Ed Lorenz gave a talk entitled, “Does the Flap of a Butterfly's Wings in Brazil Set Off a Tornado in Texas?” which contributed to the term “butterfly effect”. He was building on his earlier, landmark 1963 paper where he examined the feasibility of “very-long-range weather prediction” and described how errors in initial conditions grow exponentially when integrated in time with numerical weather prediction models. This exponential error growth, known as chaos, results in a deterministic predictability limit that restricts the use of individual forecasts in decision making, because they do not quantify the inherent uncertainty of weather conditions. This is particularly problematic when forecasting extreme weather events, such as hurricanes, heatwaves, or floods.\n\n\nRecognizing the limitations of deterministic forecasts, weather agencies around the world issue probabilistic forecasts. Such forecasts are based on ensembles of deterministic forecasts, each of which is generated by including synthetic noise in the initial conditions and stochasticity in the physical processes. Leveraging the fast error growth rate in weather models, the forecasts in an ensemble are purposefully different: the initial uncertainties are tuned to generate runs that are as different as possible and the stochastic processes in the weather model introduce additional differences during the model run. The error growth is mitigated by averaging all the forecasts in the ensemble and the variability in the ensemble of forecasts quantifies the uncertainty of the weather conditions.\n\n\nWhile effective, generating these probabilistic forecasts is computationally costly. They require running highly complex numerical weather models on massive supercomputers multiple times. Consequently, many operational weather forecasts can only afford to generate ~10–50 ensemble members for each forecast cycle. This is a problem for users concerned with the likelihood of rare but high-impact weather events, which typically require much larger ensembles to assess beyond a few days. For instance, one would need a 10,000-member ensemble to forecast the likelihood of events with 1% probability of occurrence with a relative error less than 10%. Quantifying the probability of such extreme events could be useful, for example, for emergency management preparation or for energy traders.\n\n \n\nSEEDS: AI-enabled advances\npaper, we present the Scalable Ensemble Envelope Diffusion Sampler (SEEDS), a generative AI technology for weather forecast ensemble generation. SEEDS is based on denoising diffusion probabilistic models, a state-of-the-art generative AI method pioneered in part by Google Research.\n\n\nSEEDS can generate a large ensemble conditioned on as few as one or two forecasts from an operational numerical weather prediction system. The generated ensembles not only yield plausible real-weather–like forecasts but also match or exceed physics-based ensembles in skill metrics such as the rank histogram, the root-mean-squared error (RMSE), and the continuous ranked probability score (CRPS). In particular, the generated ensembles assign more accurate likelihoods to the tail of the forecast distribution, such as ±2σ and ±3σ weather events. Most importantly, the computational cost of the model is negligible when compared to the hours of computational time needed by supercomputers to make a forecast. It has a throughput of 256 ensemble members (at 2° resolution) per 3 minutes on Google Cloud TPUv3-32 instances and can easily scale to higher throughput by deploying more accelerators. \n\n\n\n\nSEEDS generates an order-of-magnitude more samples to in-fill distributions of weather patterns.\n\nGenerating plausible weather forecasts\nGlobal Ensemble Forecast System, GEFS) for a particular date during the 2022 European heat waves. We also compare the results to the forecasts from a Gaussian model that predicts the univariate mean and standard deviation of each atmospheric field at each location, a common and computationally efficient but less sophisticated data-driven approach. This Gaussian model is meant to characterize the output of pointwise post-processing, which ignores correlations and treats each grid point as an independent random variable. In contrast, a real weather map would have detailed correlational structures. \n\n\nBecause SEEDS directly models the joint distribution of the atmospheric state, it realistically captures both the spatial covariance and the correlation between mid-tropospheric geopotential and mean sea level pressure, both of which are closely related and are commonly used by weather forecasters for evaluation and verification of forecasts. Gradients in the mean sea level pressure are what drive winds at the surface, while gradients in mid-tropospheric geopotential create upper-level winds that move large-scale weather patterns. \n\n\nThe generated samples from SEEDS shown in the figure below (frames Ca–Ch) display a geopotential trough west of Portugal with spatial structure similar to that found in the operational U.S. forecasts or the reanalysis based on observations. Although the Gaussian model predicts the marginal univariate distributions adequately, it fails to capture cross-field or spatial correlations. This hinders the assessment of the effects that these anomalies may have on hot air intrusions from North Africa, which can exacerbate heat waves over Europe.\n\n\n\n\nStamp maps over Europe on 2022/07/14 at 0:00 UTC. The contours are for the mean sea level pressure (dashed lines mark isobars below 1010 hPa) while the heatmap depicts the geopotential height at the 500 hPa pressure level. (A) The ERA5 reanalysis, a proxy for real observations. (Ba-Bb) 2 members from the 7-day U.S. operational forecasts used as seeds to our model. (Ca-Ch) 8 samples drawn from SEEDS. (Da-Dh) 8 non-seeding members from the 7-day U.S. operational ensemble forecast. (Ea-Ed) 4 samples from a pointwise Gaussian model parameterized by the mean and variance of the entire U.S. operational ensemble.\n\nCovering extreme events more accurately  \n\n\nSEEDS provides better statistical coverage of the 2022/07/14 European extreme heat event, denoted by the brown star . Each plot shows the values of the total column-integrated water vapor (TCVW) vs. temperature over a grid point near Lisbon, Portugal from 16,384 samples generated by our models, shown as green dots, conditioned on 2 seeds (blue squares) taken from the 7-day U.S. operational ensemble forecasts (denoted by the sparser brown triangles). The valid forecast time is 1:00 local time. The solid contour levels correspond to iso-proportions of the kernel density of SEEDS, with the outermost one encircling 95% of the mass and 11.875% between each level.\n\n \n\nConclusion and future outlook\n \n\nAcknowledgements\nAll SEEDS authors, Lizao Li, Rob Carver, Ignacio Lopez-Gomez, Fei Sha and John Anderson, co-authored this blog post, with Carla Bromberg as Program Lead. We also thank Tom Small who designed the animation. Our colleagues at Google Research have provided invaluable advice to the SEEDS work. Among them, we thank Leonardo Zepeda-Núñez, Zhong Yi Wan, Stephan Rasp, Stephan Hoyer, and Tapio Schneider for their inputs and useful discussion. We thank Tyler Russell for additional technical program management, as well as Alex Merose for data coordination and support. We also thank Cenk Gazen, Shreya Agrawal, and Jason Hickey for discussions in the early stage of the SEEDS work.",
     "url": "https://blog.research.google/2024/03/generative-ai-to-quantify-uncertainty.html",
@@ -120,114 +100,144 @@
     "type": "rss"
   },
   {
-    "title": "AIのエロ漫画では抜けない問題",
-    "description": "1: 名無し : 2026/12/20(日) 13:17:16.90 ID:WRZqxlRh0  椎名高志  @Takashi_Shiina    最近AIででっち上げたエロ漫画がけっこう出回ってるような気がするのだが、ちゃんとそれっぽいのになんかこう、「こんなんがシコいんやろ？しらんけど」みたいな、きわめて何か生命に",
-    "url": "https://majikichi.com/archives/11068563.html",
-    "publishedAt": "2026-12-20T05:00:51Z",
-    "source": "Majikichi.com",
+    "title": "【マジかよ】うんちしたときに便器の水が尻に跳ね返る『ポセイドンの口づけ』問題をAIが解決したと話題に「私たちはずっと、設計上の欠陥を見過ごしていた」",
+    "description": "【マジかよ】うんちしたときに便器の水が尻に跳ね返る『ポセイドンの口づけ』問題をAIが解決したと話題に「私たちはずっと、設計上の欠陥を見過ごしていた」の記事ページ",
+    "url": "http://blog.esuteru.com/archives/10596178.html",
+    "publishedAt": "2026-12-20T17:00:05Z",
+    "source": "Esuteru.com",
     "category": "AI News",
     "importance": 6,
     "type": "newsapi"
   },
   {
-    "title": "【AmazonクリスマスSALE】TechZen タブレット Android 16 タブレット 10インチ Wi-Fiモデル Gemini AI搭載 128GB ROM+26GB RAM",
-    "description": "【AmazonクリスマスSALE】TechZen タブレット Android 16 タブレット 10インチ Wi-Fiモデル Gemini AI搭載 128GB ROM+26GB RAM パソコン関連激安特価情報【ノートPC/タブレットPC】",
-    "url": "https://ks4402.blog.fc2.com/blog-entry-121297.html",
-    "publishedAt": "2026-12-20T05:00:00Z",
-    "source": "Fc2.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "株式会社アット折込政治活動ビラが新聞折込広告基準に準拠しているかをAIで確認　アット折込が新聞折込向けAI簡易審査サービスを開発",
-    "description": "新聞折込広告をAIで簡易審査株式会社アット折込（横浜市青葉区、代表取締役・泉 悠）は、政治活動ビラや選挙運動ビラの配布専用サイト「1000kyo.jp」用に「新聞折込広告AI簡易審査」を開発しました。今回の発表に合わせ、印刷前の原稿確認を体験できる専用ページを用意しました。「原稿を出してみないと、何を指摘される...",
-    "url": "https://japan.cnet.com/release/31234494/",
-    "publishedAt": "2026-12-20T04:52:40Z",
-    "source": "CNET",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "継続的に改善できるメタデータ基盤とAIでの活用について — HACK The Nikkei",
-    "description": "取り組みの全体像 「日経電子版の有料会員数の月別推移を見たい」。この一文からグラフを描くまでには、いくつか判断が必要です。電子版の有料契約を表すのはどの契約コードか。月末時点の契約状態はどのテーブルに残っているか。同じ人を二度数えないために、どの ID を使えばよいか。 指標の定義や集計に使うデータソ...",
-    "url": "https://hack.nikkei.com/blog/advent20261214/",
-    "publishedAt": "2026-12-20T04:30:21Z",
-    "source": "Nikkei.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "【朗報】核融合発電、AIのおかげで実現しそうwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
-    "description": "1: 名無し 2026/12/20(日) 12:34:23.918 ID:.ptVp5wuC\n 核融合発電、ＡＩで開発加速　３０年代半ばにも実現―米研究所https://www.jiji.com/sp/article?k=2026121900400&g=int \n\n2: 名無し 2026/12/20(日) 12:34:35.362 ID:.ptVp5wuC\n 次世代エネルギーとして期待される核...",
-    "url": "http://blog.livedoor.jp/nanjstu/archives/63674913.html",
-    "publishedAt": "2026-12-20T04:03:07Z",
-    "source": "Livedoor.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "AIがObsidianを使う時代だからこそ、人間が「考えるための土台」の話を残しておきたい",
-    "description": "Obsidianについての「技術」をまとめたテキスト＆動画コンテンツ「Obsidianの全技術」というものを作りました。",
-    "url": "https://knowledgestuck.substack.com/p/aiobsidian",
-    "publishedAt": "2026-12-20T04:00:52Z",
-    "source": "Substack.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "「AIが奪い去ったのは人間の仕事なんかじゃなく“○○という最後の優しい言い訳”なんだよな」→残酷で耳が痛すぎると話題に・・・・・・",
-    "description": "「AIが奪い去ったのは人間の仕事なんかじゃなく“○○という最後の優しい言い訳”なんだよな」→残酷で耳が痛すぎると話題に・・・・・・ - オレ的ゲーム速報の記事",
-    "url": "https://jin115.com/archives/52464605.html",
-    "publishedAt": "2026-12-20T04:00:28Z",
-    "source": "Jin115.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "【悲報】AIアニメ、弱点を克服し人間に完全勝利するｗｗｗｗ",
-    "description": "1： 2026/12/20(日) 10:38:22.16 \nIntroducing Anime Studio.Build your anime world: design characters, shape the story, direct each scene.> Up to 45 sec in 1080p, up to 10 references> 30+ original anime styles> Customize your cast> Built to fix AI anime a...",
-    "url": "http://onecall2ch.com/archives/11153435.html",
-    "publishedAt": "2026-12-20T03:45:01Z",
-    "source": "Onecall2ch.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "3AGameFactory-Motion | 人型から翼のある生物や機械まで！AIエージェントでリグと複雑な動きを生成する研究",
-    "description": "Bohan Zeng氏らが、形の異なる3Dモデルにリグを付け、指示どおりの動きを生成する研究「3AGameFactory-Motion」を公開。実装と評価用データ「DivDynBench」も公開されています。",
-    "url": "https://3dnchu.com/archives/3agamefactory-motion/",
-    "publishedAt": "2026-12-20T03:39:46Z",
-    "source": "3dnchu.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "果物たっぷり！甘いひとときを♪「40代中心！フルーツ満載のスイーツフェス♪」個室スタイル/WhiteKey AI Matching／マッチングあり",
-    "description": "2026年12月20日(日) 15:00〜16:30（受付開始 14:45）に、札幌｜札幌コンファレンスホールで開催する婚活パーティーです。対象は男性 40〜52歳 / 女性 38〜50歳・独身です。参加費は男性 4,300円 / 女性 1,000円です。本人確認は、当日受付で、公的証明書（運転免許証やマイナンバーカードなど）により満年齢を確認します。主催者情報はホワイトキーです。予約受付はmachicon JAPAN（運営：株式会社リンクバル）です。",
-    "url": "https://machicon.jp/events/k0zFIR/",
-    "publishedAt": "2026-12-20T03:35:03Z",
+    "title": "【安定職業】キャリア男性と、1対1の出会い♥「Around40★公務員/一流企業男性」デザートワイン＆スイーツ付き個室スタイル/White Key AI Matching/マッチングあり",
+    "description": "2027年1月21日(木) 19:30〜21:00（受付開始 19:15）に、新宿｜コンファレンス東京で開催する婚活パーティーです。対象は男性 39〜53歳 / 女性 38〜52歳・独身です。参加費は男性 5,500円 / 女性 700円です。本人確認は、当日受付で、公的証明書（運転免許証やマイナンバーカードなど）により満年齢を確認します。主催者情報はホワイトキーです。予約受付はmachicon JAPAN（運営：株式会社リンクバル）です。",
+    "url": "https://machicon.jp/events/YWtFwM/",
+    "publishedAt": "2026-12-20T16:00:07Z",
     "source": "Machicon.jp",
     "category": "AI News",
     "importance": 6,
     "type": "newsapi"
   },
   {
-    "title": "「AI Friends」に『HiGH&LOW』の琥珀・コブラ・雨宮雅貴・雨宮広斗が登場！　AIキャラクターと対話可能",
-    "description": "LINEヤフー株式会社は12月18日、AIキャラクターと対話できるサービス「AI Friends」で、映画・ドラマ『HiGH&LOW』シリーズの「琥珀」「コブラ」「雨宮雅貴」「雨宮広斗」のAIキャラクターの提供を開始したと発表しまし",
-    "url": "https://www.appbank.net/2026/12/20/iphone-news/3210504.php",
-    "publishedAt": "2026-12-20T03:30:00Z",
-    "source": "Appbank.net",
+    "title": "Apple、Siriチームが「次世代のエージェント」を開発中。デバイス上での動作を目指す",
+    "description": "AppleのSiriチームが、デバイス上で動作する次世代のAIエージェントを開発していることが求人情報から明らかになりました。プライバシーを確保しながら、ユーザーの依頼に応じてタスクを遂行できるAIモデルの開発を目指して…",
+    "url": "https://www.danshihack.com/2026/12/21/junp/apple-rumour-286.html",
+    "publishedAt": "2026-12-20T15:00:25Z",
+    "source": "Danshihack.com",
     "category": "AI News",
     "importance": 6,
     "type": "newsapi"
+  },
+  {
+    "title": "[みんなのケータイ]足を怪我してしまった今秋、筆者の相棒はAIでした",
+    "description": "2026年も残すところあと2週間弱となりました。今年のスマホ生活を振り返ると、最大のトピックは“AI”だったと思います。",
+    "url": "https://k-tai.watch.impress.co.jp/docs/column/minna/2165035.html",
+    "publishedAt": "2026-12-20T15:00:00Z",
+    "source": "Impress.co.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "【DXSQUARE】新着記事「「教える人がいない」から始まったDX──ヤマナミ麺芸社がデータとAIで進める現場改善」を公開しました",
+    "description": "",
+    "url": "https://dx.ipa.go.jp/interview-yamanami",
+    "publishedAt": "2026-12-20T15:00:00Z",
+    "source": "Ipa.go.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "[スタパ齋藤の「スタパトロニクスMobile」]写真のホコリ取りはAIに丸投げ!!!",
+    "description": "画家の金子ナンペイさんが、あることをしていて、それがきっかけで「長年熱望していたアプリ」を発見した。「Retouch4me Dust」というAI駆動の「写真のホコリ消し専用アプリ」である。",
+    "url": "https://k-tai.watch.impress.co.jp/docs/column/stapa/2165735.html",
+    "publishedAt": "2026-12-20T15:00:00Z",
+    "source": "Impress.co.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "[レポート]AI agents for PostgreSQL replication and partitioning に参加してきた #DAT404 #AWSreInvent",
+    "description": "AWS re:Invent 2026の「DAT404: AI agents for PostgreSQL replication and partitioning」に参加し、AI エージェントがデータベース運用を支援する実践的な設計方針を学んできました。読み取り専用ツールと社内ルールを組み合わせた「アドバイザー型エージェント」の構築から、論理レプリケーション・パーティショニングの支援までをライブデモを交えて紹介します。",
+    "url": "https://dev.classmethod.jp/articles/reinvent2026-report-dat404/",
+    "publishedAt": "2026-12-20T14:47:59Z",
+    "source": "Classmethod.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+    "description": "JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する...",
+    "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+    "publishedAt": "2026-12-20T14:39:05Z",
+    "source": "Publickey1.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "【悲報】アニメ監督、ブチギレ「原作のアニメ化してない部分をAIでアニメ化しないで。それで満足ならボクはもうアニメ作らない」",
+    "description": "1：   2026/12/20(日) 20:55:09.36           ※関連記事    【画像】この漫画の「ダメ人間」と付き合っている彼女の話、少し怖くて草ｗｗｗｗｗ",
+    "url": "http://onecall2ch.com/archives/11153619.html",
+    "publishedAt": "2026-12-20T14:35:38Z",
+    "source": "Onecall2ch.com",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "中国の国営航空会社が、日本への旅行禁止措置で大打撃。三大航空会社の赤字2000億超",
+    "description": "1 ： アメリカンショートヘア(東京都) [US] ：2026/12/20(日) 19:46:54.93 ID:apTfYpbf0https://x.com/JapanBanZaiLove/status/2134175393490092507中国の国営航空会社が、日本への旅行禁止措置で大打撃！三大航空会社の赤字は2000億日本円超…中国人は「中国人が日本に行か...",
+    "url": "http://matometanews.com/archives/2124500.html",
+    "publishedAt": "2026-12-20T14:18:00Z",
+    "source": "Matometanews.com",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "【悲報】AIアニメの進化、さすがにアニメ関係者も穏やかではいられない模様",
+    "description": "1:それでも動く名無し  2026/12/20(日) 19:03:10.31 ID:4Vmx6avP0  げそいくお      チラムネの監督",
+    "url": "https://itsoku.org/archives/63675511.html",
+    "publishedAt": "2026-12-20T14:10:34Z",
+    "source": "Itsoku.org",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "【悲報】AI驚き屋なんだが驚き疲れたわ。なんやこの異常事態",
+    "description": "1: ななしさん＠発達中  2026/12/20(日) 00:23:15  ID:zV3P   いやんなかもう、一年前とかならAIの力借りても到底難しかったことが、museに指示するだけで簡単にできる neonやらと組み合わせれば簡単にできる　 なんやこれ",
+    "url": "https://hattatu-matome.ldblog.jp/archives/63675358.html",
+    "publishedAt": "2026-12-20T14:01:36Z",
+    "source": "Ldblog.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "Honda VEZEL×oops cool コラボ楽曲「かなりラブい(VEZEL Remix)」発表会 / カオナビCPO井上英樹氏に聞く、AI時代の人材戦略【まとめ記事】",
+    "description": "本田技研工業株式会社（以下、Honda）は2026年12月18日（金）、東京・西新宿のPARK TOWER HALLにて、Honda VEZEL×oops cool コラボ楽曲「かなりラブい (VEZEL Remix)」発表会を開催した。同社のコンパクトSUV「VEZEL（ヴェゼル）」の新グレード「e:HEV TRAILSPORT」および...",
+    "url": "https://itlifehack.jp/archives/11066743.html",
+    "publishedAt": "2026-12-20T14:00:18Z",
+    "source": "Itlifehack.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "publishedAt": "Mon, 21 Dec 2026 06:00:00 GMT",
+    "source": "OpenAI News",
+    "category": "AI News",
+    "importance": 5,
+    "type": "rss"
   },
   {
     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -280,71 +290,51 @@
     "type": "rss"
   },
   {
-    "title": "人が見るのは数件だけ。差分比較で店名検索の副作用を確かめる - Tabelog Tech Blog",
-    "description": "この記事は 食べログアドベントカレンダー2026 の20日目の記事です はじめに こんにちは。食べログカンパニー 開発本部 ユーザープロダクト開発部 ユーザープロダクトチームの@gggkです。 日頃から検索まわりの改善に取り組んでいますが、店名検索のように入力パターンが多様な機能は、テストがとにかく大変です。狙いどおりに変わったかは代表的な店名やクエリで確かめられますが、関係なさそうな店名や入力で意図しない変化が起きていないかまでは確かめきれません。 そこで試したのが、シードデータを使った新旧差分比較です…",
-    "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261220",
-    "publishedAt": "2026-12-20T05:01:23Z",
-    "source": "Tabelog.com",
+    "title": "【悲報】クラファンで5000万集めて2年かけたゲームの末路がこちら",
+    "description": "1:それでも動く名無し  2026/12/20(日) 01:25:17.16 ID:T2w6IfeW0  上級騎士なるにぃ氏は、クラウドファンディングで約5,085万円の支援を集めて開発を進めていたアクションゲーム『誓いノ淵』について、現体制での開発を中止すると発表しました。    企業との協業でも「クオ",
+    "url": "https://itsoku.org/archives/63676079.html",
+    "publishedAt": "2026-12-20T16:40:53Z",
+    "source": "Itsoku.org",
     "category": "AI News",
     "importance": 5,
     "type": "newsapi"
   },
   {
-    "title": "不正送金問題の三井住友銀行アプリ、iOS最新版は「12.7.0」で確定。Xで告知",
-    "description": "三井住友銀行は12月20日11時48分、公式Xアカウントで、iOS版「三井住友銀行アプリ」の最新バージョンが「12.7.0」であると告知しました。アプリ内のポップアップもしくはアプリストアからの更新を呼びかけ、不正送金などの被害を防ぐためOSを最新に保つよう勧めています。\n\n12月20日(日)現在、三井住友銀行アプリのiOS版最新バージョンは「12.7.0」です。アプリ内のポップアップもしくはアプリストアからアップデートをお願いします。また不正送金などの被害を防ぐため、スマートフォンやパソコンのOSは最新の状態に…",
-    "url": "https://smhn.info/202612-smbc-app-ios-12-7-0-official-x-announcement",
-    "publishedAt": "2026-12-20T04:35:03Z",
+    "title": "国「置き配は届けた時点で完了、盗まれても補償なんかないよ」",
+    "description": "1 ：ななしさん ：26/12/20(日) 07:46:26 ID:???\n\n置き配問題\n\n\n\n\n\n13 ：ななしさん ：26/12/20(日) 08:06:24 ID:???再配達地獄から配達員を救う為に生まれたのが置き配だろうに…\n\n\n125 ：ななしさん ：26/12/20(日) 09:08:17 ID:???盗んだ奴が悪くて配達員と配達会社...",
+    "url": "https://goldennews.blog.jp/archives/52311597.html",
+    "publishedAt": "2026-12-20T15:04:35Z",
+    "source": "Blog.jp",
+    "category": "AI News",
+    "importance": 5,
+    "type": "newsapi"
+  },
+  {
+    "title": "[本日の一品]オタ仲間に薦めまくっている“動く缶バッジ”、「Adget Can-Badge」",
+    "description": "筆者は言うまでもなくオタです。はい。",
+    "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2163370.html",
+    "publishedAt": "2026-12-20T15:00:00Z",
+    "source": "Impress.co.jp",
+    "category": "AI News",
+    "importance": 5,
+    "type": "newsapi"
+  },
+  {
+    "title": "その「Muse」、Meta製じゃないかも。偽アプリがストアに登場",
+    "description": "iPhoneのApp Storeに、偽Museが出現したことがわかりました。\n　いまApp Storeで「Muse」と探す人の目当ては言うまでもなく、メール返信や店の予約などを任せられるMetaの「Muse from Meta」でしょう。日本では10月23日に提供が始まり、12月18日には声で話せるボイスモードも登場しました。\n　話題のアプリだけに、名前が似た別アプリをうっかり入れてしまう人も出ています。ストアランキングは12月20日時点で138位となっています。\n　しかも、間違えたまま払ってしまうと痛手です。「…",
+    "url": "https://smhn.info/202612-app-store-muse-lookalike-not-meta",
+    "publishedAt": "2026-12-20T14:31:38Z",
     "source": "Smhn.info",
     "category": "AI News",
     "importance": 5,
     "type": "newsapi"
   },
   {
-    "title": "Cinematic City | コードでAbrar Ahmed氏の作品を完成動画から再構築！マンハッタンの映像とBlenderシーンを公開！",
-    "description": "Prithvi-Web氏が、Claude Codeを使ってマンハッタンの街並みをBlender上に再構築した短編「Cinematic City」を公開しています。10秒の完成映像に加え、Blenderシーン、生成コード、15章の制作ガイドも配布されています。",
-    "url": "https://3dnchu.com/archives/cinematic-city-blender/",
-    "publishedAt": "2026-12-20T04:30:06Z",
-    "source": "3dnchu.com",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "【衝撃】三井住友銀行、アプリを更新しただけで不正送金されて終わる･････",
-    "description": "1: それでも動く名無し 2026/12/19(土) 16:46:41.37 ID:lzzo0vCZ0\n 振込限度額も勝手に書き換えられる模様",
-    "url": "https://world-fusigi.net/archives/11153261.html",
-    "publishedAt": "2026-12-20T04:05:27Z",
-    "source": "World-fusigi.net",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "Physika 0.2.1 | Blenderの剛体シミュレーションをJoltでベイクできる無料の物理エンジン！",
-    "description": "Voyagerが、Blenderの剛体シーンをベイクし、破砕や破片・粉じんの表現も扱えるオープンソースの物理エンジン「Physika」を公開しています。",
-    "url": "https://3dnchu.com/archives/physika/",
-    "publishedAt": "2026-12-20T04:02:26Z",
-    "source": "3dnchu.com",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "【開催報告】Girls Meet STEM in AWS で実践女子学園中学校の皆さんをお迎えしました",
-    "description": "こんにちは。アマゾン ウェブ サービス ジャパン合同会社 (以下、AWS) でソリューションアーキテクトとして […]",
-    "url": "https://aws.amazon.com/jp/blogs/news/girls-meet-stem-jissen-jhs-2026/",
-    "publishedAt": "2026-12-20T04:00:41Z",
-    "source": "Amazon.com",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "Humanoit 1.1 | 顔・髪・服をブラウザーで編集できるOSSの3Dキャラクターエディター！足の筋肉・脂肪・腱もモデル化",
-    "description": "Avetis Zakharyan氏のオープンソース3Dキャラクターエディター「Humanoit」が1.1に更新。顔・髪・衣装をブラウザーで編集できるツールに、足の筋肉・脂肪・腱を扱う詳細な構造モデルが加わりました。",
-    "url": "https://3dnchu.com/archives/humanoit/",
-    "publishedAt": "2026-12-20T03:52:09Z",
-    "source": "3dnchu.com",
+    "title": "強盗を閉じ込めて警察へ走る車、月の引力と夜更かし、UFOで鳴きやむ虫…【1分でわかる世界の不思議 #006】",
+    "description": "世界には、知らなくても困らないけれど、知るとちょっと面白いことがたくさんある。TOCANAの注目記事と未掲載の海外ニュースから、知的好奇心をくすぐる10本をお届けする。\n\n\n01　UFOが現れると虫もカエルも鳴きやむ？\n米国のUFO研究家リチャード・ドーラン氏が、UFOの出現と...",
+    "url": "https://tocana.jp/2026/12/post_302974_entry.html",
+    "publishedAt": "2026-12-20T14:00:49Z",
+    "source": "Tocana.jp",
     "category": "AI News",
     "importance": 5,
     "type": "newsapi"
