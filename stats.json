@@ -1,15 +1,11 @@
 {
   "totalArticles": 35,
   "todayArticles": 0,
-  "highImportanceCount": 4,
-  "mediumImportanceCount": 23,
-  "lowImportanceCount": 8,
-  "averageImportance": "6.2",
+  "highImportanceCount": 3,
+  "mediumImportanceCount": 26,
+  "lowImportanceCount": 6,
+  "averageImportance": "6.1",
   "sourceStats": [
-    {
-      "source": "Prtimes.com",
-      "count": 9
-    },
     {
       "source": "OpenAI News",
       "count": 5
@@ -23,11 +19,15 @@
       "count": 5
     },
     {
-      "source": "ZDNet",
+      "source": "Machicon.jp",
+      "count": 3
+    },
+    {
+      "source": "Gamespark.jp",
       "count": 2
     },
     {
-      "source": "Livedoor.com",
+      "source": "Itsoku.org",
       "count": 2
     },
     {
@@ -35,15 +35,15 @@
       "count": 2
     },
     {
-      "source": "CNET",
-      "count": 2
-    },
-    {
-      "source": "Digiday.jp",
+      "source": "Matometanews.com",
       "count": 1
     },
     {
-      "source": "Diamond.jp",
+      "source": "Taisy0.com",
+      "count": 1
+    },
+    {
+      "source": "Danshihack.com",
       "count": 1
     }
   ],
@@ -84,7 +84,7 @@
     {
       "date": "2026/12/23",
       "articleCount": 22,
-      "highImportanceCount": 2
+      "highImportanceCount": 1
     },
     {
       "date": "2026/12/24",
@@ -92,8 +92,8 @@
       "highImportanceCount": 0
     }
   ],
-  "lastUpdated": "2026-12-24T05:45:53.827Z",
-  "updateTime": "2026/12/24 5:45:53",
+  "lastUpdated": "2026-12-24T16:02:31.334Z",
+  "updateTime": "2026/12/24 16:02:31",
   "systemInfo": {
     "version": "1.0.0",
     "autoUpdate": true,
@@ -114,34 +114,34 @@
     "topKeywords": [
       {
         "keyword": "AI",
-        "count": 25
+        "count": 27
       },
       {
         "keyword": "Google",
-        "count": 6
+        "count": 8
       },
       {
         "keyword": "OpenAI",
-        "count": 4
+        "count": 3
       },
       {
         "keyword": "ChatGPT",
-        "count": 2
+        "count": 1
       },
       {
         "keyword": "Meta",
         "count": 1
       },
       {
-        "keyword": "Microsoft",
+        "keyword": "人工知能",
         "count": 1
       }
     ],
     "trendingTopics": [],
     "qualityMetrics": {
       "articlesWithSummary": 0,
-      "averageTitleLength": 53.114285714285714,
-      "sourceDiversity": 11
+      "averageTitleLength": 53.542857142857144,
+      "sourceDiversity": 18
     }
   }
 }
