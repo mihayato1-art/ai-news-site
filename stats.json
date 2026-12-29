@@ -2,9 +2,9 @@
   "totalArticles": 35,
   "todayArticles": 0,
   "highImportanceCount": 4,
-  "mediumImportanceCount": 25,
-  "lowImportanceCount": 6,
-  "averageImportance": "6.2",
+  "mediumImportanceCount": 21,
+  "lowImportanceCount": 10,
+  "averageImportance": "6.1",
   "sourceStats": [
     {
       "source": "OpenAI News",
@@ -20,14 +20,14 @@
     },
     {
       "source": "CNET",
-      "count": 4
-    },
-    {
-      "source": "Prtimes.com",
-      "count": 4
+      "count": 3
     },
     {
       "source": "Livedoor.com",
+      "count": 2
+    },
+    {
+      "source": "Ryukoku.ac.jp",
       "count": 2
     },
     {
@@ -35,15 +35,15 @@
       "count": 1
     },
     {
+      "source": "Machicon.jp",
+      "count": 1
+    },
+    {
+      "source": "Prtimes.com",
+      "count": 1
+    },
+    {
       "source": "Agora-web.jp",
-      "count": 1
-    },
-    {
-      "source": "Diamond.jp",
-      "count": 1
-    },
-    {
-      "source": "Predge.jp",
       "count": 1
     }
   ],
@@ -92,8 +92,8 @@
       "highImportanceCount": 0
     }
   ],
-  "lastUpdated": "2026-12-29T06:50:19.159Z",
-  "updateTime": "2026/12/29 6:50:19",
+  "lastUpdated": "2026-12-29T16:54:40.438Z",
+  "updateTime": "2026/12/29 16:54:40",
   "systemInfo": {
     "version": "1.0.0",
     "autoUpdate": true,
@@ -116,7 +116,7 @@
     "topKeywords": [
       {
         "keyword": "AI",
-        "count": 28
+        "count": 23
       },
       {
         "keyword": "Google",
@@ -124,22 +124,22 @@
       },
       {
         "keyword": "OpenAI",
-        "count": 3
+        "count": 4
       },
       {
         "keyword": "ChatGPT",
-        "count": 1
+        "count": 2
       },
       {
-        "keyword": "Microsoft",
+        "keyword": "Meta",
         "count": 1
       }
     ],
     "trendingTopics": [],
     "qualityMetrics": {
       "articlesWithSummary": 0,
-      "averageTitleLength": 53.74285714285714,
-      "sourceDiversity": 16
+      "averageTitleLength": 52.51428571428571,
+      "sourceDiversity": 19
     }
   }
 }
