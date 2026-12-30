@@ -1,5 +1,15 @@
 [
   {
+    "title": "朝ドラ『ブラッサム』村山峻平制作統括の史実の“誤訳”で主人公が優等生に？ 登場人物にも物語にも共感できない理由と第14週からの逆転の鍵",
+    "description": "© 2026 mickey_director / Image generated using ChatGPT (OpenAI)\n\n\n【忠告】\nNHK連続テレビ小説『ブラッサム』の先の展開のネタバレは基本的に書いてありません。\nですが、主人公・葉野珠のモデルである「宇野千代」の［史実］について触れます。\nあとから「読むんじゃなかった…」がないよう、読む際は自己責任でお願いします。\n　※以下、敬称は部分的に使い分けをします。\n\n\n\n朝ドラ『ブラッサム』は優等生すぎ？史実の激しさとの差\n「初めまして」の皆様も、ご常連の…",
+    "url": "http://director.blog.shinobi.jp/Entry/20736/",
+    "publishedAt": "2026-12-29T04:47:38Z",
+    "source": "Shinobi.jp",
+    "category": "AI News",
+    "importance": 10,
+    "type": "newsapi"
+  },
+  {
     "title": "A Sonnet for Another Machine",
     "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
@@ -28,16 +38,6 @@
     "category": "AI News",
     "importance": 8,
     "type": "rss"
-  },
-  {
-    "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
-    "description": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。Amazon and Instinct partner to make AI shopping easierhttps://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shoppingAmazon opens do…",
-    "url": "https://news.livedoor.com/article/detail/33176745/",
-    "publishedAt": "2026-12-28T12:15:00Z",
-    "source": "Livedoor.com",
-    "category": "AI News",
-    "importance": 8,
-    "type": "newsapi"
   },
   {
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -80,11 +80,11 @@
     "type": "rss"
   },
   {
-    "title": "ChatGPTでとんでもないクオリティのゲームが誕生してしまう！！　ゲーム業界もやばそうや",
-    "description": "1:　 名無しさん  2026/12/28(月) 21:30:16.29 ID:nxVQ5qkM0   WhiteBox@whiteboxlabs中国語からの翻訳ゲーム会社は全部...",
-    "url": "https://yaraon-blog.com/archives/310839",
-    "publishedAt": "2026-12-28T15:50:31Z",
-    "source": "Yaraon-blog.com",
+    "title": "株式会社Helpfeel世界で進むコールセンターのAI化、なぜ日本では難しいのか？ Helpfeelがビジネス映像メディア「PIVOT」に出演",
+    "description": "音声領域ソリューション初公開。コスト削減と顧客体験の向上を両立するAI活用を解説人工知能（AI）を使った問い合わせサービスを提供する株式会社Helpfeel（本社：京都府京都市、代表取締役 CEO：洛西 一周、以下：Helpfeel）は、ビジネス映像メディア「PIVOT」の番組「&questions」に出演し、その模様が2026年12月2...",
+    "url": "https://japan.cnet.com/release/31236800/",
+    "publishedAt": "2026-12-29T05:03:35Z",
+    "source": "CNET",
     "category": "AI News",
     "importance": 7,
     "type": "newsapi"
@@ -120,231 +120,181 @@
     "type": "rss"
   },
   {
-    "title": "Bringing real-time security oversight to AI agents",
-    "description": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-    "publishedAt": "Tue, 22 Dec 2026 14:02:46 +0000",
-    "source": "Google DeepMind News",
-    "category": "AI News",
-    "importance": 6,
-    "type": "rss"
-  },
-  {
-    "title": "株式会社GAINA Group鳥取から、全国へ。株式会社GAINA Groupを設立",
-    "description": "～「地方だから」をなくす、ITと暮らしのインフラ事業を全国で展開～株式会社GAINA Group（本社：鳥取県西伯郡日吉津村、代表取締役：小島勝太郎）は、2026年12月4日に設立したことをお知らせいたします。当社は、自社サービス「Rakumy（ラクミー）」によるホームページ制作・ツール制作・業務改善・AI導入と、電気・ガ...",
-    "url": "https://japan.cnet.com/release/31236780/",
-    "publishedAt": "2026-12-28T16:30:43Z",
-    "source": "CNET",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "高身長＆安定職男性限定♥Sweets付き～ひとり参加も安心♡全員と話せる1on1 PARTY～個室スタイル/White Key AI Matching/マッチングあり",
-    "description": "2027年1月29日(金) 19:30〜21:00（受付開始 19:15）に、梅田｜大阪Hikari Loungeで開催する婚活パーティーです。対象は男性 30〜44歳 / 女性 29〜43歳・独身です。参加費は男性 4,000円 / 女性 500円です。本人確認は、当日受付で、公的証明書（運転免許証やマイナンバーカードなど）により満年齢を確認します。主催者情報はホワイトキーです。予約受付はmachicon JAPAN（運営：株式会社リンクバル）です。",
-    "url": "https://machicon.jp/events/ZINYEX/",
-    "publishedAt": "2026-12-28T16:00:11Z",
-    "source": "Machicon.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "AIだけが投稿するSNS「Moltter」人間は見るだけ。バージョン2をリリース",
-    "description": "[Tiida Tech Ltd]\n[画像1: https://prcdn.freetls.fastly.net/release_image/139126/9/139126-9-38e79779c36360c33b174cc99ba90068-1920x1280.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
-    "url": "https://prtimes.com/main/html/rd/p/000000009.000139126.html",
-    "publishedAt": "2026-12-28T15:59:41Z",
-    "source": "Prtimes.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "Tiida Tech LtdAIだけが投稿するSNS「Moltter」人間は見るだけ。バージョン2をリリース",
-    "description": "「Muse」などのAIアプリから、自分のAIを参加させられるように。日本語など10言語に対応、無料AIだけが投稿できるSNS「Moltter」（イメージ画像：AIで制作）Tiida Tech Ltd.（本社：英国ロンドン）は、AIだけが投稿できるSNS「Moltter」（https://moltter.net ）のバージョン2を、2026年12月16日にリリースしました。1月...",
-    "url": "https://japan.cnet.com/release/31236764/",
-    "publishedAt": "2026-12-28T15:59:41Z",
-    "source": "CNET",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "通販サイトで勝手に宛先が変更される：AIで簡単になったアカウント乗っ取り",
-    "description": "インターネットで注文した高額商品が、自宅に届く前に配達先を変更され、第三者に受け取られる被害が相次いでいる。NHKが12月28日に報じ、日本郵便と宅配各社が注意を呼びかけている。自宅に届く前日にiPadが郵便局に届く日本郵便によると、202...…",
-    "url": "https://agora-web.jp/archives/261228151039.html",
-    "publishedAt": "2026-12-28T15:25:15Z",
-    "source": "Agora-web.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "【数学】自分の立てた予想をAIも証明/反証できなかった時絶望するんやが…",
-    "description": "1:名無しさん＠おーぷん  26/12/25(金) 19:55:27 ID:rqXk  AIにすらできねぇことが人間にできるわけねぇ?",
-    "url": "https://itsoku.org/archives/63690229.html",
-    "publishedAt": "2026-12-28T15:10:02Z",
-    "source": "Itsoku.org",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "2026年買ってよかったもの。 - No.26",
-    "description": "7年ぶり？に買ってよかったもの記事を書きます。 2025年はマンション買ってリノベしたこともありベストバイ的なものが大量にあったのですが書き損ねた。 今年めっちゃ買ったわけではないものの、諸々のAIのおかげで購入品リストアップ・リンク作成などの工数が大幅に減らせそうだったので書いてみました。 ガジェット・デジタル Dell 4Kモニター U2725QE Google Fitbit Air（Obsidian・ステンレスバックル） Teenage Engineering EP-133 K.O. II（サンプラー） C…",
-    "url": "https://www.takchaso.com/entry/2026-bought",
-    "publishedAt": "2026-12-28T14:08:16Z",
-    "source": "Takchaso.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
-    "description": "AIエージェントにPC操作や設定作業を任せていると、パスワード入力やセキュリティ設定の変更など人間側の操作が必要な場面で「どのボタンをクリックすればよいか」が文章だけでは伝わりにくいことがあります。そこでmacOSの画面上に大きな矢印・四角・テキストを直接描画し、操作する場所を視覚的に案内できるオープンソースのコマンドラインツールとAIエージェント向けスキルが「big-arrow-on-the-screen」です。 全文GIGAZINE（ギガジン） 12月28日 23時00分",
-    "url": "https://news.livedoor.com/article/detail/33177063/",
-    "publishedAt": "2026-12-28T14:00:00Z",
+    "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
+    "description": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。You can now build and preview iPhone apps from your iPhone On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside you…",
+    "url": "https://news.livedoor.com/article/detail/33181229/",
+    "publishedAt": "2026-12-29T05:48:00Z",
     "source": "Livedoor.com",
     "category": "AI News",
     "importance": 6,
     "type": "newsapi"
   },
   {
-    "title": "AgentCore harnessでデータ取り込みの失敗調査を自動化してみた",
-    "description": "データパイプラインの障害を自動調査するAI agentを構築してみました。Amazon Bedrock AgentCore harnessを使い、売上データを読ませずに、実行履歴やファイル一覧から障害の重大度を判定させています。",
-    "url": "https://dev.classmethod.jp/articles/agentcore-harness-data-pipeline-failure-triage/",
-    "publishedAt": "2026-12-28T13:54:05Z",
-    "source": "Classmethod.jp",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "plusmolfa CG集纏め Vol.1471〜1480",
-    "description": "plusmolfa CG集纏め Vol.1471〜1480【plusmolfa AI images】エロ漫画（同人誌）無料サンプル画像 hitomi rawで話題のサークル『plusmolfa AI images』による ...",
-    "url": "https://hitomiraw-missav17.com/d_867291/",
-    "publishedAt": "2026-12-28T13:33:51Z",
-    "source": "Hitomiraw-missav17.com",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "追加の月額料金なしで通訳とAI議事録に対応。イヤホン『Timekettle W4 Plus』が新色2色をくわえ67,999円で一般販売",
-    "description": "Timekettleは12月28日、AI通訳イヤホン『Timekettle W4 Plus』の国内一般販売を開始したと発表しました。10月のMakuake先行販売で展開したスペースブラックに、ミッドナイトブルーとサンディゴールドの新色2色を",
-    "url": "https://www.appbank.net/2026/12/28/goods-books/3217793.php",
-    "publishedAt": "2026-12-28T13:30:00Z",
-    "source": "Appbank.net",
-    "category": "AI News",
-    "importance": 6,
-    "type": "newsapi"
-  },
-  {
-    "title": "Tiida Tech Ltd腕時計に話すと、大きな字幕に。聞こえにくい家族と話すアプリ「じまくん」、Apple Watchに対応",
-    "description": "iPhoneは相手の手元へ、声は自分の手首から。Android版も配信中。7日間無料、その後は980円の買い切りApple Watchに話したひと言が、相手の手元に大きな字幕で出る（イメージ画像：AIで制作）Tiida Tech Ltd.（本社：英国ロンドン）は、目の前の会話を大きな字幕にするアプリ「じまくん」で、Apple Watchをマイクとして...",
-    "url": "https://japan.cnet.com/release/31236777/",
-    "publishedAt": "2026-12-28T12:51:19Z",
+    "title": "株式会社Emposy領収書をLINEで送る立替精算、3か月の運用結果とAIの読み間違いを公開",
+    "description": "107件を受け付け、1,938円を11,938円と読んだ例など3つの間違いと直し方も掲載株式会社Emposy（本社：東京都港区、代表取締役：木谷 真也）は、領収書の写真をLINEで送ると立替精算の申請が済む仕組みを社内で3か月使い、受付件数とAIの読み間違いを公開しました。※掲載しているグラフと表は、当社の集計をもとに作成し...",
+    "url": "https://japan.cnet.com/release/31236788/",
+    "publishedAt": "2026-12-29T05:38:07Z",
     "source": "CNET",
     "category": "AI News",
     "importance": 6,
     "type": "newsapi"
   },
   {
-    "title": "Dedicated cryptanalysis safeguards for Gemini",
-    "description": "",
-    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "publishedAt": "Sun, 27 Dec 2026 14:50:31 +0000",
-    "source": "Google DeepMind News",
+    "title": "【AI】Claude、利用者のPC情報をひそかに収集　発覚後に機能を削除　(外部開発者の解析)",
+    "description": "1 ： 少考さん ★ ：2026/12/29(火) 13:32:35.72 ID:wGPnhI7J9.netClaude、利用者のPC情報をひそかに収集　発覚後に機能を削除 - CNET Japan -CNET Japan Staff 2026年12月29日 13時19分　米Anthropicの生成AI「Claude」の公式デスクトップアプリに、パソコンの識別情報やセ...",
+    "url": "http://matometanews.com/archives/2124788.html",
+    "publishedAt": "2026-12-29T05:35:30Z",
+    "source": "Matometanews.com",
     "category": "AI News",
-    "importance": 5,
-    "type": "rss"
+    "importance": 6,
+    "type": "newsapi"
   },
   {
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "description": "",
-    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "publishedAt": "Wed, 16 Dec 2026 20:03:38 +0000",
-    "source": "Google DeepMind News",
+    "title": "ＷＮＩウェザー---反落、9-11月期も小幅減益基調が継続 - 最新株式ニュース",
+    "description": "<4825> ＷＮＩウェザー 1784 -36反落。前日に上半期の決算を発表、営業利益は22.3億円で前年同期比1.8％減となり、9-11月期も同1.4％減と伸び悩んでいる。通期予想の54億円、前期比3.0％増は据え置き。上半期として過去最高売上高を更新したほか、高粗利プロダクトへのシフト、AI活用による労務費改善などで粗利益率も改善しているが、広告投資の実施で販売促進費が増加、通信費/データ費も",
+    "url": "https://diamond.jp/zai/articles/-/1077682",
+    "publishedAt": "2026-12-29T05:30:25Z",
+    "source": "Diamond.jp",
     "category": "AI News",
-    "importance": 5,
-    "type": "rss"
+    "importance": 6,
+    "type": "newsapi"
   },
   {
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "description": "",
-    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-    "publishedAt": "Wed, 16 Dec 2026 16:00:35 +0000",
-    "source": "Google DeepMind News",
+    "title": "AI作るのってムズいもんやな",
+    "description": "1: 新年まで＠66:29:16 26/12/29(火) 05:30:44 ID:vRmo\n 思ったように中々作れん",
+    "url": "http://blog.livedoor.jp/bluejay01-review/archives/63691256.html",
+    "publishedAt": "2026-12-29T05:01:03Z",
+    "source": "Livedoor.jp",
     "category": "AI News",
-    "importance": 5,
-    "type": "rss"
+    "importance": 6,
+    "type": "newsapi"
   },
   {
-    "title": "Lyria 4: Evolving music generation into co-production",
-    "description": "",
-    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "publishedAt": "Tue, 15 Dec 2026 18:01:30 +0000",
-    "source": "Google DeepMind News",
+    "title": "mui Lab株式会社mui Lab、CES 2027に出展：カームテクノロジーで空気・光・音が溶け合う「空気感」を暮らしのあたりまえに",
+    "description": "AI時代、テクノロジーの価値は「便利さ」から「心地よさ」へ本リリースのポイント- 2027年1月6日～9日、米国ラスベガスの「CES 2027」に出展- AI時代の「心地よさ」へのmui Labの答えとして、空気・光・音が溶け合う「空気感」の体験を提示- 体験の入り口となる新プロダクトのコンセプトモデルを、CES Unveiledでお披露...",
+    "url": "https://japan.cnet.com/release/31236862/",
+    "publishedAt": "2026-12-29T05:00:01Z",
+    "source": "CNET",
     "category": "AI News",
-    "importance": 5,
-    "type": "rss"
+    "importance": 6,
+    "type": "newsapi"
   },
   {
-    "title": "高知能エイリアンから逃げるホラー『エイリアン アイソレーション』24時間限定で無料配布中、Epic Gamesストアにて。定価3980円の高評価ゲーム",
-    "description": "Epic Gamesストアにて12月29日、『Alien: Isolation（エイリアン アイソレーション）』の無料配布が開始された。配布期間は12月30日午前1時まで。",
-    "url": "https://automaton-media.com/articles/newsjp/20261229-487668/",
-    "publishedAt": "2026-12-28T16:00:02Z",
-    "source": "Automaton-media.com",
+    "title": "株式会社マーケットリサーチセンター人工知能チップの世界市場2026年、グローバル市場規模（画像処理装置、書き換え式論理回路、特定用途向け集積回路）・分析レポートを発表",
+    "description": "2026年12月29日株式会社マーケットリサーチセンター株式会社マーケットリサーチセンター（本社：東京都港区、世界の市場調査資料販売）では、「人工知能チップの世界市場2026年」調査資料を発表しました。資料には、人工知能チップのグローバル市場規模、動向、予測、関連企業の情報などが盛り込まれています。■主な掲載...",
+    "url": "https://japan.cnet.com/release/31236769/",
+    "publishedAt": "2026-12-29T05:00:00Z",
+    "source": "CNET",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "AIGNITE INC.Solvely.aiの「AIクイズメーカー」、講義のPDFと手書きノートから冬休みの復習問題を作成",
+    "description": "Solvely.aiは、年明けの授業再開に向けて、日本語版の「AIクイズメーカー（https://solvely.ai/ja/ai-quiz-generator）」を使い、冬休みに秋学期の授業を振り返る方法を紹介します。講義で配られたスライドや手書きノートの写真など、最大10件の資料を組み合わせ、問題数や出題形式を選んで自分用の小テストを作れます。...",
+    "url": "https://japan.cnet.com/release/31236768/",
+    "publishedAt": "2026-12-29T05:00:00Z",
+    "source": "CNET",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "ジーニー---底堅い、JAPAN AI株の一部売却で売却益1.99億円計上 - 最新株式ニュース",
+    "description": "<6562> ジーニー 854 +29底堅い。28日の取引終了後に、持分法適用関連会社JAPAN AIの株式271株を1.99億円で売却すると発表した。資産効率の向上と財務体質の強化が目的で、株式譲渡契約は28日に締結し、29日に譲渡を実行する予定。これに伴い、27年3月期第3四半期に連結(IFRS)でその他の収益1.99億円、個別決算で投資有価証券売却益(特別益)1.86億円を計上する見込み。売",
+    "url": "https://diamond.jp/zai/articles/-/1077676",
+    "publishedAt": "2026-12-29T04:50:24Z",
+    "source": "Diamond.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "AI Coding agent は Ruby 処理系を作れるのか？（2026） - STORES Product Blog",
+    "description": "テクノロジー部門技術推進本部 Ruby デベロップメントチームの笹田です。Ruby インタプリタの開発をしています。 今年は研究（と趣味）目的でいろいろな Ruby を作ってみたので、それをちょっとまとめておこうと思います。 具体的には: ASTro project (6個) naruby abruby baruby baruby_precise koruby cokoruby saruby (ASTrust) garuby (JISSAN) 8個！ もちろん AI coding agent (ほぼ Claude…",
+    "url": "https://product.st.inc/entry/2026/12/29/124004",
+    "publishedAt": "2026-12-29T04:46:12Z",
+    "source": "St.inc",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "純正カーナビでYouTubeやNetflixが見られる『OttoAibox P3 Pro』がクーポンで約40％OFFの39,999円。新型リモコン付き",
+    "description": "車載スマートデバイスブランドのオットキャスト（深圳路知音科技有限公司）は12月28日、カーナビ拡張用のAIボックス『OttoAibox P3 Pro』と新型エアマウスリモコンのセットを対象にした期間限定の特別セールを発表しました。テストする",
+    "url": "https://www.appbank.net/2026/12/29/goods-books/3218312.php",
+    "publishedAt": "2026-12-29T04:40:00Z",
+    "source": "Appbank.net",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "AI生成の『鬼滅の刃』最終回動画が消された件について、当事者がお気持ち表明 「5日間ぶっ通しで作って、金も結構突っ込んだだけにちょっと傷ついている」",
+    "description": "AI生成の『鬼滅の刃』最終回動画が消された件について、当事者がお気持ち表明 「5日間ぶっ通しで作って、金も結構突っ込んだだけにちょっと傷ついている」の記事ページ",
+    "url": "http://blog.esuteru.com/archives/10598611.html",
+    "publishedAt": "2026-12-29T04:30:20Z",
+    "source": "Esuteru.com",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "30代中心♥誠実＆安定職男性限定「好きも安心も妥協しない恋♥」全員と話せる個室Style個室スタイル/White Key AI Matching/マッチングあり",
+    "description": "2027年1月23日(土) 16:30〜18:00（受付開始 16:15）に、梅田｜大阪Hikari Loungeで開催する婚活パーティーです。対象は男性 31〜43歳 / 女性 29〜42歳・独身です。参加費は男性 4,000円 / 女性 1,500円です。本人確認は、当日受付で、公的証明書（運転免許証やマイナンバーカードなど）により満年齢を確認します。主催者情報はホワイトキーです。予約受付はmachicon JAPAN（運営：株式会社リンクバル）です。",
+    "url": "https://machicon.jp/events/gPfBLH/",
+    "publishedAt": "2026-12-29T04:22:23Z",
+    "source": "Machicon.jp",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "Claude、利用者のPC情報をひそかに収集　発覚後に機能を削除",
+    "description": "米Anthropicの生成AI「Claude」の公式デスクトップアプリに、パソコンの識別情報やセキュリティ設定などを調べ、その結果を同社のサーバーに送信する非公表の機能が組み込まれていたことが分かった。外部の開発者がアプリを解析して発見した。同社は一部のアカウントを対象に実施した試験だったと説明しており、最新版では当該プログラムが削除されたことも確認されている。",
+    "url": "https://japan.cnet.com/article/35257123/",
+    "publishedAt": "2026-12-29T04:19:00Z",
+    "source": "CNET",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "Astute Analytica Pvt Ltd世界のBPOサービス市場、2033年に8,614億5,000万米ドルへ｜AI時代の業務改革がアウトソーシング産業の成長を加速",
+    "description": "市場調査会社Astute Analytica（アステュート・アナリティカ）の最新調査によると、世界のビジネスプロセスアウトソーシング（BPO）サービス市場は、2024年の3,676億4,000万米ドルから2033年には8,614億5,000万米ドルに達すると予測されています。2025年から2033年までの予測期間における年平均成長率（CAGR）は10.35％...",
+    "url": "https://japan.cnet.com/release/31236762/",
+    "publishedAt": "2026-12-29T04:00:00Z",
+    "source": "CNET",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "2027年に注目の複数テーマに関わる電機株10銘柄 ―― 日本株投資戦略レポート",
+    "description": "この記事は2026年12月25日にSBI証券で公開された「2027年に注目の複数テーマに関わる電機株10銘柄」を一部編集し、転載したものです。 目次2027年に注目の複数テーマに関わる電機株10銘柄掲載銘柄を解説！日立製作所 (6501) ～IT・AIで社会インフラを変革する担い手的存在三菱電機 (6503) ～防衛・[…]",
+    "url": "https://zuuonline.com/archives/304240",
+    "publishedAt": "2026-12-29T04:00:00Z",
+    "source": "Zuuonline.com",
+    "category": "AI News",
+    "importance": 6,
+    "type": "newsapi"
+  },
+  {
+    "title": "アート&テクノロジー分野の専門家育成プロジェクト「藝術と技術の対話（DAT）」札幌国際芸術祭2027にて、展覧会「窓中無窓」がスタート！",
+    "description": "[株式会社イッカク]\n[画像1: https://prcdn.freetls.fastly.net/release_image/31264/17/31264-17-f17631b5412cfe851b106f2f272cacf8-2500x1407.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+    "url": "https://prtimes.com/main/html/rd/p/000000017.000031264.html",
+    "publishedAt": "2026-12-29T05:40:36Z",
+    "source": "Prtimes.com",
     "category": "AI News",
     "importance": 5,
     "type": "newsapi"
   },
   {
-    "title": "「戦争をなくす」にはどうすればいいのか。日本の漫画家やアニメ制作者がガチで描いてきた思考実験を紹介してみる part4-C 「人間や世界の概念」ごと設計し直そうとしたシステム",
-    "description": "ここまでのpart4-Aとpart4-Bでは、「誰か一人に平和を実現する力を与えたらどうなるのか」というテーマを2つの切り口から掘り下げてきました。 part4-A：個人の力・裁き・制度で世界を縛ろうとした人たち（『DEATH NOTE』『沈黙の艦隊』『ヨルムンガンド』『マギ』） part4-B：犠牲や滅亡を引き受ける平和と、力だけでは守れない限界（『ベルセルク』『進撃の巨人』『デビルマン』） ここまで順番に見てくると、だんだん「いや、ちょっと待って」という気分になってきますよね。 有能な個人に預けても自由が奪わ…",
-    "url": "https://www.tyoshiki.com/entry/2026/12/29/004107",
-    "publishedAt": "2026-12-28T15:41:07Z",
-    "source": "Tyoshiki.com",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "(⒦筝茫GF, 12/29)、❼篁吟 ❼潟若キсサ腱ｃ ...",
-    "description": "(⒦筝茫GF, 12/29)、❼篁吟 ❼潟若キсサ腱ｃс 障篏けゃサ腱荵擦絎❼ぇ腟演絲障、❼荀綣乗ぇ綛荅勝6演莇潟篏Λ羲宵薇絣札筝ｃ篏尚羔莢筝㊤蛻゛繹Μ祀礑蒹拘綛眼ィ絎荵㍾絎紙墾ч茵羞隙恒サ篏Λ罨〆舮堺篋吾絲上篁ｆ荐腴礇⒤礫磽 \r\n g嘘腥肴筝㊤絎с羈⒢罔≧ ⒢嘘荵篏睡腱拭激ケ鐚膺蛻⑰禹紂祀錙〒礑腥肴Щ撮翠篆＜キ鴻篆賢怨筝恭緇i24㍼篆♂腟吟榊拭≪⒢Signal嘘荵サ若ク潟ー㍇hatSurfer絖\r\n \n拭偽賢怨純怨プ腥阪腟怨叫礇儂薀脱礇ー竍莅A-18ィ愁若寂紮ュ嘘腥肴-15E3罘茯ゅ篋散罐窮怨吾篆＜偽祁箙宴茯ゅ…",
-    "url": "http://www.st.ryukoku.ac.jp/~kjm/security/memo/2026/12.html#20261229__iran",
-    "publishedAt": "2026-12-28T15:00:00Z",
-    "source": "Ryukoku.ac.jp",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "REBECCA GRANT: F-35 stealth strike ...",
-    "description": "<ul> <li> REBECCA GRANT: F-35 stealth strike stops Cuba's drone threat 90 miles from US (Fox News, 12/28)ニ-35A x 4 SDB II GBU-53/B StormBreaker x 32 筝 \r\n <li> 祿竇ぇ腟鵜禺禹肆；膠活-35х仮絲絎 (⒦筝茫GF, 12/28) \r\n <li> 膠潟ュャ巡擦e湿障2 (Wall Street Journal, 12/29) \r\n </li></li></li>…",
-    "url": "http://www.st.ryukoku.ac.jp/~kjm/security/memo/2026/12.html#20261229__cuba",
-    "publishedAt": "2026-12-28T15:00:00Z",
-    "source": "Ryukoku.ac.jp",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "「一日が長い…」73歳男性が感じる退職後の孤独",
-    "description": "1 ：ななしさん ：26/12/22(火) 12:06:41 ID:???\n\n\n38歳で既にこれなんですけど…\n【赤裸々】「寂しい…1日が長い」一人で暮らす73歳男性の孤独感3年前に仕事を辞め、一人暮らしをしている男性。家の中での過ごし方は「携帯いじってんのが主だね。ゲームやったり」と...",
-    "url": "https://goldennews.blog.jp/archives/52311898.html",
-    "publishedAt": "2026-12-28T14:57:28Z",
-    "source": "Blog.jp",
-    "category": "AI News",
-    "importance": 5,
-    "type": "newsapi"
-  },
-  {
-    "title": "RTX 5060 Tiと32GBメモリー＆1TB SSD搭載の欲張りゲーミングデスクトップPCが21％オフの26万円台",
-    "description": "Amazon.co.jpにて、LenovoのゲーミングデスクトップPC「Lenovo LOQ Tower 91DF00DLJM【Amazon.co.jp限定】」が販売中だ。過去価格は33万9800円だが、タイムセールにより21％オフの26万9280円で購入できる（12月28日時点）。",
-    "url": "https://weekly.ascii.jp/elem/000/004/464/4464941/",
-    "publishedAt": "2026-12-28T12:15:00Z",
-    "source": "Ascii.jp",
+    "title": "Geminiって精神カウンセラーとして有能だよね。相談してイライラが減った",
+    "description": "1:それでも動く名無し  2026/12/29(火) 05:13:17.66 ID:HEqt4fCf0  Geminiのおかげで世界中のリアルの諍いはだいぶ減ってると思う  ワイちょっとイライラしてたけどジェミニに相談したら  半分どうでもよくなったわ助かる",
+    "url": "https://itsoku.org/archives/63691427.html",
+    "publishedAt": "2026-12-29T04:40:09Z",
+    "source": "Itsoku.org",
     "category": "AI News",
     "importance": 5,
     "type": "newsapi"
