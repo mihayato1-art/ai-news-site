@@ -1,10 +1,10 @@
 {
-  "totalArticles": 30,
+  "totalArticles": 29,
   "todayArticles": 0,
   "highImportanceCount": 3,
-  "mediumImportanceCount": 19,
-  "lowImportanceCount": 8,
-  "averageImportance": "6.1",
+  "mediumImportanceCount": 21,
+  "lowImportanceCount": 5,
+  "averageImportance": "6.2",
   "sourceStats": [
     {
       "source": "OpenAI News",
@@ -15,42 +15,42 @@
       "count": 5
     },
     {
-      "source": "Prtimes.com",
-      "count": 4
-    },
-    {
-      "source": "Doorblog.jp",
+      "source": "Smhn.info",
       "count": 2
     },
     {
-      "source": "Classmethod.jp",
-      "count": 2
-    },
-    {
-      "source": "Qiita.com",
+      "source": "Hatenablog.com",
       "count": 1
     },
     {
-      "source": "Automaton-media.com",
+      "source": "Matometanews.com",
       "count": 1
     },
     {
-      "source": "Tyoshiki.com",
+      "source": "Esuteru.com",
       "count": 1
     },
     {
-      "source": "Hitomiraw-missav17.com",
+      "source": "Jin115.com",
       "count": 1
     },
     {
-      "source": "CNET",
+      "source": "Hatenablog.jp",
+      "count": 1
+    },
+    {
+      "source": "Nwknews.jp",
+      "count": 1
+    },
+    {
+      "source": "Rakuten.co.jp",
       "count": 1
     }
   ],
   "categoryStats": [
     {
       "category": "AI News",
-      "count": 30
+      "count": 29
     }
   ],
   "totalTools": 6,
@@ -83,7 +83,7 @@
     },
     {
       "date": "2027/1/1",
-      "articleCount": 20,
+      "articleCount": 19,
       "highImportanceCount": 0
     },
     {
@@ -92,8 +92,8 @@
       "highImportanceCount": 0
     }
   ],
-  "lastUpdated": "2027-01-02T05:46:08.204Z",
-  "updateTime": "2027/1/2 5:46:08",
+  "lastUpdated": "2027-01-02T15:56:58.280Z",
+  "updateTime": "2027/1/2 15:56:58",
   "systemInfo": {
     "version": "1.0.0",
     "autoUpdate": true,
@@ -108,16 +108,16 @@
       "2024/3/20": 2,
       "2024/3/18": 1,
       "2024/3/29": 1,
-      "2027/1/1": 20
+      "2027/1/1": 19
     },
     "topKeywords": [
       {
         "keyword": "AI",
-        "count": 21
+        "count": 23
       },
       {
         "keyword": "Google",
-        "count": 5
+        "count": 6
       },
       {
         "keyword": "OpenAI",
@@ -126,17 +126,13 @@
       {
         "keyword": "ChatGPT",
         "count": 1
-      },
-      {
-        "keyword": "Meta",
-        "count": 1
       }
     ],
     "trendingTopics": [],
     "qualityMetrics": {
       "articlesWithSummary": 0,
-      "averageTitleLength": 47.766666666666666,
-      "sourceDiversity": 17
+      "averageTitleLength": 49.206896551724135,
+      "sourceDiversity": 20
     }
   }
 }
